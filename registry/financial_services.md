@@ -1,8 +1,8 @@
 ---
 domain: Financial Services
-version: 1.2
-last_verified: 2026-11-16
-next_check_due: 2026-12-01
+version: 1.3
+last_verified: 2026-12-03
+next_check_due: 2026-12-13
 sources: [cftc.gov, sec.gov, federalregister.gov, ecfr.gov, consumerfinance.gov]
 applies_to_projects: []
 ---
@@ -69,10 +69,10 @@ Governs use of consumer reports. Applies when using credit reports, background c
 **Enforced by:** FinCEN  
 Requires financial institutions to maintain AML programs, file Suspicious Activity Reports (SARs), and comply with Customer Due Diligence (CDD) rules. Threshold for what constitutes a "financial institution" is broad.
 
-### FinCEN / Beneficial Ownership Rule — 🔴 DOMESTIC COMPANIES NOW EXEMPT
-FinCEN's interim final rule (March 26, 2025) removed BOI reporting requirements for **all U.S.-formed entities and U.S. persons**. "Reporting company" now means only entities **formed under foreign law** that registered to do business in the U.S. — and even those need not report U.S.-person beneficial owners. The Eleventh Circuit has since upheld the CTA's constitutionality, but the domestic exemption stands under the FinCEN rule.
+### FinCEN / Beneficial Ownership Rule — 🔴 DOMESTIC COMPANIES NOW EXEMPT (final rule)
+FinCEN's interim final rule (March 26, 2025) removed BOI reporting requirements for **all U.S.-formed entities and U.S. persons**. 🟢 **Made final (checked 2026-12-03):** final rule RIN 1506-AB67, published and effective **August 14, 2026**, adopts the exemption with limited changes; FinCEN also plans a one-time deletion of BOI it holds on U.S. companies and U.S. persons (Federal Register public-inspection copy, FR Doc. 2026-16576). "Reporting company" now means only entities **formed under foreign law** that registered to do business in the U.S. — and even those need not report U.S.-person beneficial owners. The Eleventh Circuit has since upheld the CTA's constitutionality, but the domestic exemption stands under the FinCEN rule.
 
-**Status:** U.S. LLCs/corporations have no federal BOI filing obligation. Watch: rule could be revised; some **states** (e.g., New York's LLC Transparency Act) have their own disclosure regimes.
+**Status:** U.S. LLCs/corporations have no federal BOI filing obligation (final since Aug 14, 2026). Watch: rule could still be revised by a future administration; some **states** (e.g., New York's LLC Transparency Act) have their own disclosure regimes.
 
 ---
 
@@ -84,8 +84,8 @@ FinCEN's interim final rule (March 26, 2025) removed BOI reporting requirements 
 - Real-time payments: FedNow and RTP network participation has compliance requirements
 
 ### Digital Assets / Cryptocurrency
-- **🔴 GENIUS Act (signed July 18, 2025) — implementation update (Nov 2026):** First federal stablecoin law. Only "permitted issuers" (insured-depository subsidiaries, federal-qualified nonbanks, or state-qualified issuers) may issue payment stablecoins for U.S. persons; 1:1 liquid reserves and monthly public reserve disclosures. **OCC final rule adopted October 21, 2026 (Bulletin 2026-50), effective January 18, 2027** — the first federal rulebook for bank and nonbank issuers; application window not yet announced. Treasury substantial-similarity principles and FinCEN/OFAC AML-sanctions rules were proposed April 2026 but **not final as of 2026-11-16**; Fed and FDIC proposals also pending. The July 18, 2026 statutory deadline was only partially met.
-- **🔴 CLARITY Act (market structure) — FAILED:** House-passed bill died in the Senate — cloture on the motion to proceed failed **49–50 on September 15, 2026**; not on the announced lame-duck schedule as of 2026-11-16, and control of the next Congress reportedly shifts. SEC/CFTC jurisdictional ambiguity persists; Howey analysis still governs.
+- **🔴 GENIUS Act (signed July 18, 2025) — implementation update (Nov 2026):** First federal stablecoin law. Only "permitted issuers" (insured-depository subsidiaries, federal-qualified nonbanks, or state-qualified issuers) may issue payment stablecoins for U.S. persons; 1:1 liquid reserves and monthly public reserve disclosures. **OCC final rule adopted October 21, 2026 (Bulletin 2026-50), effective January 18, 2027** — the first federal rulebook for bank and nonbank issuers; application window not yet announced. Treasury substantial-similarity principles and FinCEN/OFAC AML-sanctions rules were proposed April 2026. 🟡 **Update (checked 2026-12-03):** the **FDIC final rule went to White House review (OIRA) Nov 16** and the **FinCEN/OFAC final AML-sanctions rule Nov 18, 2026** — neither published yet. The Fed's proposal (Federal Register Sept 29, 2026) closed comments Nov 30; a Fed governor said Nov 25 the Fed may miss the Jan 18, 2027 date. OCC application window still not announced (waits on OMB approval of its application form). The July 18, 2026 statutory deadline was only partially met. (Fed proposal read on federalregister.gov; FDIC/FinCEN/OIRA and OCC window via secondary sources and occ.gov.)
+- **🔴 CLARITY Act (market structure) — FAILED:** House-passed bill died in the Senate — cloture on the motion to proceed failed **49–50 on September 15, 2026**; still stalled as of 2026-12-03 (a motion to reconsider keeps it technically alive; no lame-duck vote announced — secondary source). It dies when the 119th Congress ends **January 3, 2027**; control of the next Congress reportedly shifts. SEC/CFTC jurisdictional ambiguity persists; Howey analysis still governs.
 - SEC enforcement posture toward digital assets has softened under current leadership; Howey analysis still governs whether a token is a security.
 - If any product involves digital assets, specialized legal review essential.
 
@@ -93,13 +93,13 @@ FinCEN's interim final rule (March 26, 2025) removed BOI reporting requirements 
 🔴 CFPB **revoked** its 2024 interpretive rule treating BNPL like credit cards (2025) and stated it will not prioritize BNPL enforcement. Regulation Z credit-card protections no longer imputed to BNPL at the federal level; state law and general UDAAP still apply.
 
 ### Open Banking / Data Sharing
-🔴 CFPB Section 1033 rule (finalized Oct 2024) is **enjoined** — E.D. Kentucky preliminary injunction bars enforcement while CFPB rewrites the rule. The first compliance date (April 1, 2026) passed without effect. **Update (Nov 2026):** CFPB sent a new 1033 proposal to OIRA in **August 2026**; a revised proposed rule is expected imminently (fee-for-data-access is the central question). Don't build compliance or product plans on the 2024 rule's specifics.
+🔴 CFPB Section 1033 rule (finalized Oct 2024) is **enjoined** — E.D. Kentucky preliminary injunction bars enforcement while CFPB rewrites the rule. The first compliance date (April 1, 2026) passed without effect. **Update (checked 2026-12-03):** CFPB sent a new 1033 proposal to OIRA on **August 4, 2026**; it is **still at OIRA and not published** (100+ days), and a Sixth Circuit appeal of the injunction continues (fee-for-data-access is the central question). consumerfinance.gov's 1033 page has not been updated since 2024; status via secondary source. Don't build compliance or product plans on the 2024 rule's specifics.
 
 ---
 
 ## Emerging / Watch Areas
 
-- **🔴 GENIUS Act implementing rules** — OCC final (effective Jan 18, 2027); Treasury/FinCEN/OFAC/Fed/FDIC still pending. Watch for application-window announcements.
+- **🔴 GENIUS Act implementing rules** — OCC final (effective Jan 18, 2027); FDIC and FinCEN/OFAC finals at OIRA (Nov 2026); Fed and Treasury still proposed. Watch for application-window announcements.
 - **🟡 Digital asset market structure** — CLARITY dead this Congress (Sept 2026 cloture failure); expect a reshaped debate under the incoming Congress.
 - **🟡 CFPB posture shift** — CFPB withdrew 67 guidance documents (May 2025), rescinded the BNPL rule, and scaled back enforcement broadly. The earlier UDAAP-as-discrimination expansion is no longer active policy. Caution: statutes are unchanged — posture can reverse with the next administration, and state AGs/state UDAP laws remain active.
 - **AI in financial decisions** — federal guidance rolled back, but ECOA/FCRA adverse-action requirements still fully apply to algorithmic underwriting.
@@ -120,5 +120,5 @@ FinCEN's interim final rule (March 26, 2025) removed BOI reporting requirements 
 
 ---
 
-*Last verified against: cftc.gov, sec.gov, consumerfinance.gov, federalregister.gov, fincen.gov, occ.gov, congress.gov (2026-11-16)*  
-*Next scheduled check: 2026-12-01*
+*Last verified against: federalregister.gov (incl. public-inspection copies), sec.gov, consumerfinance.gov (2026-12-03); occ.gov (added to the whitelist 2026-12-03); OIRA status and CLARITY status via secondary sources (not on the whitelist). congress.gov not reached.*  
+*Next scheduled check: 2026-12-13*

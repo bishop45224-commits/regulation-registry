@@ -1,17 +1,17 @@
 ---
 domain: Security & Assurance Frameworks (Non-Regulatory)
-version: 1.1
-last_verified: 2026-11-16
-next_check_due: 2026-12-01
+version: 1.2
+last_verified: 2026-12-03
+next_check_due: 2026-12-13
 sources: [nist.gov, ftc.gov, naic.org]
 non_regulatory: true
-applies_to_projects: []
+applies_to_projects: [skaisked]
 ---
 
 # Standards & Assurance Frameworks Reference
 
 > **Scope:** Voluntary certification and attestation frameworks (ISO, SOC, NIST) that overlap with, help satisfy, or are contractually demanded alongside the legal obligations tracked in this registry.
-> **Source Note:** ⚠️ These are NOT laws or regulations. They come from standards bodies (ISO), the AICPA (SOC), and NIST (voluntary frameworks). They will never surface from the approved government-source whitelist — this file must be maintained manually or via separately approved sources (iso.org, aicpa-cima.com, nist.gov).
+> **Source Note:** ⚠️ These are NOT laws or regulations. They come from standards bodies (ISO), the AICPA (SOC), and NIST (voluntary frameworks). They are on the approved whitelist only as non-regulatory sources (iso.org and aicpa-cima.com added 2026-12-03; nist.gov already listed).
 > **Why they're in the registry anyway:** (1) Customers, carriers, and enterprise procurement demand them contractually even where no law requires them. (2) Regulators and courts increasingly treat them as evidence of the standard of care. (3) Some laws now reference them directly (e.g., TRAIGA's NIST AI RMF safe harbor; Illinois SB 315's independent audit mandate).
 > **Reminder:** This is a reference, not legal advice. Get qualified review before commercial launch.
 
@@ -44,13 +44,15 @@ CPA attestation (also under SSAE 18) against the Trust Services Criteria: Securi
 
 ### NIST Cybersecurity Framework (CSF 2.0)
 Voluntary; not certifiable. Common language for security programs (Govern, Identify, Protect, Detect, Respond, Recover). Often the internal skeleton onto which ISO/SOC controls are mapped.
+🟢 **Status (checked 2026-12-03 on nist.gov):** no CSF 2.1. New companion pieces only (e.g., a draft quick-start guide on using AI for CSF analysis, SP 1353; final SP 1347; community profiles). The Cyber AI Profile (IR 8596) is still a preliminary draft (Dec 16, 2025).
 
 ### NIST AI Risk Management Framework (AI RMF 1.0 + Generative AI Profile)
 Voluntary; not certifiable — but the most legally significant framework in this file for AI work:
 - **TRAIGA (TX):** substantial compliance with the current NIST AI RMF (incl. GenAI Profile) is an affirmative defense.
-- **NAIC AI Model Bulletin (24 states + DC):** model-governance expectations track AI RMF structure.
+- **NAIC AI Model Bulletin (28 states + DC + PR, NAIC map Nov 13, 2026):** model-governance expectations track AI RMF structure.
 - **Colorado SB 26-189 / CPPA ADMT rules:** documentation and governance expectations align with RMF functions.
 - Referenced in federal procurement and enforcement conversations as the standard of care.
+- 🟢 **Status (checked 2026-12-03 on nist.gov):** still AI RMF 1.0; NIST says it "is being revised as part of the White House AI Action Plan," no draft or date yet. Latest related item: a concept note (Apr 7, 2026) for a Critical Infrastructure Profile.
 
 ---
 
@@ -71,10 +73,10 @@ Voluntary; not certifiable — but the most legally significant framework in thi
 ## Practical Guidance
 
 - **Sequence for a small tech company:** NIST CSF-aligned internal program → SOC 2 Type 1 → SOC 2 Type 2 → ISO 27001 only if selling internationally/enterprise. Add ISO 42001 or documented AI RMF alignment when AI features become customer-facing.
-- **Don't certify for its own sake:** attestations are sales enablers and evidence of care; the binding obligations remain the laws in the other five registry files.
+- **Don't certify for its own sake:** attestations are sales enablers and evidence of care; the binding obligations remain the laws in the five law files of this registry (platform_rules.md is the other non-law file).
 - **Watch:** regulators increasingly hard-wiring frameworks into law (TRAIGA, IL SB 315). Expect more statutes to reference NIST AI RMF and independent audits — this file's velocity is rising.
 
 ---
 
-*Non-regulatory reference. Sources: nist.gov, aicpa-cima.com, iso.org (not on approved whitelist — manual verification), ftc.gov, naic.org (2026-07-07)*
-*Next scheduled check: 2026-08-01*
+*Non-regulatory reference. Sources: nist.gov and naic.org (2026-12-03); aicpa-cima.com and iso.org (added to the whitelist 2026-12-03 as non-regulatory; not re-read 2026-12-03, nothing pending).*
+*Next scheduled check: 2026-12-13*

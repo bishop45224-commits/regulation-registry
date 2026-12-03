@@ -1,8 +1,8 @@
 ---
 domain: Employment & Labor Technology
-version: 1.2
-last_verified: 2026-11-16
-next_check_due: 2026-12-01
+version: 1.3
+last_verified: 2026-12-03
+next_check_due: 2026-12-13
 sources: [dol.gov, eeoc.gov, federalregister.gov, ecfr.gov]
 applies_to_projects: []
 ---
@@ -39,7 +39,7 @@ Governs minimum wage, overtime, and child labor. Critical for:
 - Overtime eligibility determination
 - Record-keeping requirements
 
-**🔴 Highly relevant — contractor rule reversal in progress:** DOL announced (Field Assistance Bulletin 2025-1, May 2025) it will **not enforce** the Biden-era 2024 independent contractor rule and has reverted to the earlier framework in investigations. A proposed rule to formally rescind and replace it (reviving the 2021 two-core-factor test: control and opportunity for profit/loss) was published Feb 27, 2026 (91 FR 9932, RIN 1235-AA46); comments closed April 28, 2026; **still no final rule as of 2026-11-16** — the 2024 rule remains codified at 29 CFR 795 but unenforced by DOL. Caution: courts and private plaintiffs may still apply their own economic-reality analyses — classification risk has NOT disappeared.
+**🔴 Highly relevant — contractor rule reversal in progress:** DOL announced (Field Assistance Bulletin 2025-1, May 2025) it will **not enforce** the Biden-era 2024 independent contractor rule and has reverted to the earlier framework in investigations. A proposed rule to formally rescind and replace it (reviving the 2021 two-core-factor test: control and opportunity for profit/loss) was published Feb 27, 2026 (91 FR 9932, RIN 1235-AA46); comments closed April 28, 2026. 🟡 **FINAL RULE (checked 2026-12-03):** DOL announced the final rule **November 19, 2026** (FR Doc. 2026-23777, published Nov 23, 2026). It rescinds the 2024 rule and restores the 2021-style test built on two core factors (control; opportunity for profit or loss), and also covers FMLA and MSPA. Effective 60 days after publication — about **January 22, 2027** (date computed; confirm on the published rule). Caution: courts and private plaintiffs may still apply their own economic-reality analyses — classification risk has NOT disappeared.
 
 ### National Labor Relations Act (NLRA)
 **Enforced by:** NLRB  
@@ -60,7 +60,7 @@ Use of AI in recruiting, screening, or hiring:
 - ADA implicated if AI screens based on disability-correlated characteristics
 - NYC Local Law 144 (effective 2023): Requires annual bias audits for automated employment decision tools. First major law of its kind — model for other jurisdictions.
 - Illinois AI Video Interview Act: Written notice and consent required before AI analysis of video interviews. Candidates can request information about AI criteria.
-- 🔴 **Illinois HB 3773 (effective Jan 1, 2026):** Amends IL Human Rights Act — prohibits using AI that has a discriminatory effect in recruitment, hiring, promotion, discipline, discharge, or other terms of employment, and requires **notice** to employees/applicants when AI is used in such decisions. IDHR implementing rules in progress.
+- 🔴 **Illinois HB 3773 (effective Jan 1, 2026):** Amends IL Human Rights Act — prohibits using AI that has a discriminatory effect in recruitment, hiring, promotion, discipline, discharge, or other terms of employment, and requires **notice** to employees/applicants when AI is used in such decisions. 🟡 IDHR's proposed implementing rules (May 15, 2026) were **withdrawn June 26, 2026**, with no date set for new ones (secondary sources) — the statute itself is in force without them.
 - 🟡 **Colorado AI Act replaced:** original SB 24-205 employment-AI obligations never took effect; replaced May 2026 by SB 26-189 (narrower ADMT disclosure framework, effective Jan 1, 2027). See ai_automation.md.
 - 🟡 **Texas TRAIGA (effective Jan 1, 2026)** covers AI in consequential employment decisions — intent-based standard. See ai_automation.md.
 - 🟡 **California AB 1883 (effective Jan 1, 2027):** bars employers from using AI workplace tools to infer employees' emotional states or collect neural data — first law of its kind; verify enacted text.
@@ -79,7 +79,7 @@ Remote work and employee monitoring technology:
 
 ### Gig / Platform Work
 **Highly active area:**
-- DOL 2024 independent contractor rule — multi-factor economic reality test
+- DOL independent contractor test — 2024 multi-factor rule being replaced by the 2026 final rule (two core factors, effective ~Jan 22, 2027; see FLSA section)
 - Several states (CA AB5, NY, NJ) have passed laws reclassifying many gig workers as employees
 - Misclassification risk: wage and hour liability, benefits obligations, tax liability
 - If building a platform that engages workers, classification analysis is essential before launch
@@ -94,7 +94,7 @@ Remote work and employee monitoring technology:
 ## Emerging / Watch Areas
 
 - **Federal AI employment regulation** — direction reversed: the Dec 2025 federal AI EO pushes **preemption of state AI laws** (including employment AI rules) rather than new federal requirements. State laws remain enforceable pending litigation. High volatility.
-- **Gig worker classification** — DOL final rescission/replacement rule pending (see FLSA section). State-level reclassification rules (CA AB5, NJ, NY) unaffected by the federal rollback.
+- **Gig worker classification** — DOL final rescission/replacement rule issued Nov 2026, effective ~Jan 22, 2027 (see FLSA section). State-level reclassification rules (CA AB5, NJ, NY) unaffected by the federal rollback.
 - **🔴 Non-compete agreements — federal ban is DEAD:** The FTC's 2024 non-compete rule was vacated (N.D. Tex.); the FTC dropped its appeals in September 2025 and removed the rule from the CFR effective Feb 12, 2026. **State law now governs** — and many states restrict non-competes. FTC continues case-by-case Section 5 enforcement against egregious non-compete use.
 - **Workplace AI monitoring** — NLRB and state agencies actively developing rules. High velocity sub-area.
 - **Pay transparency** — state pay transparency laws continue expanding; verify per-state before posting roles.
@@ -123,5 +123,5 @@ Remote work and employee monitoring technology:
 
 ---
 
-*Last verified against: dol.gov, eeoc.gov, federalregister.gov, ftc.gov (2026-11-16)*  
-*Next scheduled check: 2026-12-01*
+*Last verified against: dol.gov, federalregister.gov (public-inspection copy), ftc.gov (2026-12-03); IDHR rule status via secondary sources. eeoc.gov: nothing pending to check.*  
+*Next scheduled check: 2026-12-13*

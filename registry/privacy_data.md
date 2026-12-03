@@ -1,10 +1,10 @@
 ---
 domain: Privacy & Data
-version: 1.2
-last_verified: 2026-11-16
-next_check_due: 2026-12-01
+version: 1.3
+last_verified: 2026-12-03
+next_check_due: 2026-12-13
 sources: [ftc.gov, consumerfinance.gov, federalregister.gov]
-applies_to_projects: []
+applies_to_projects: [skaisked]
 ---
 
 # Privacy & Data Regulation Reference
@@ -87,16 +87,36 @@ All have enacted comprehensive consumer privacy laws in the 2023–2025 wave. Mo
 - **🔴 Indiana (ICDPA), Kentucky (KCDPA), Rhode Island (RIDTPPA): all effective January 1, 2026.** Indiana and Kentucky track the Virginia model (penalties up to $7,500/violation, 30-day cure). Rhode Island has notably **low applicability thresholds** (35K consumers, or 10K if >20% revenue from data sales), penalties up to $10,000/violation, and **no cure period**.
 
 **🟡 Next wave (passed 2026, not yet effective — verify enacted texts):**
-- **Louisiana** (Data Privacy Act) and **Oklahoma**: effective **January 1, 2027**
-- **Delaware amendments** expanding covered businesses: January 1, 2027
-- **Alabama**: May 1, 2027 · **Vermont**: January 1, 2028
+- **Louisiana** (Data Privacy Act, SB 386) and **Oklahoma** (SB 546): effective **January 1, 2027**. Thresholds: LA >$25M revenue, 75,000 consumers or 50% revenue from data sales (must honor browser opt-out signals); OK 100,000 consumers (or 25,000 + >50% revenue from sales).
+- **🔴 Delaware HB 380** (amends DPDPA), **January 1, 2027**: threshold drops to **10,000 consumers** (lowest in the US), or 5,000 + >20% revenue from data sales; sensitive data widened. A modest user base could reach it.
+- **Connecticut:** 2025 amendments (threshold 35,000; profiling assessments) in effect July 1, 2026; ban on selling precise geolocation Oct 1, 2026; data-broker registration Jan 1, 2027.
+- **Alabama** (HB 351): May 1, 2027 — above 25,000 AL consumers; businesses under 500 employees exempt unless they sell data · **Vermont**: January 1, 2028
+- (Next-wave details from the policy-changes watch baseline, 2026-11-30, law-firm and tracker sources.)
 
 **Pattern across these states:** Controller/processor framework, consumer rights (access/delete/correct/portability/opt-out of profiling), data protection assessments for high-risk processing, no private right of action (except Delaware for some provisions).
 
 ### Ohio — 🟡 NEW TO REGISTRY (no comprehensive privacy law)
-Ohio has **not** passed a CCPA-style law. An **Ohio Personal Privacy Act** has been introduced in the legislature; no passage found as of 2026-11-16. What Ohio does have:
+Ohio has **not** passed a CCPA-style law. The current bill appears to be **HB 801, the "Ohio Privacy Act"** (136th General Assembly; announced by Rep. Russo March 27, 2026; matching the announcement to HB 801 is inferred) — still in House committee, not passed, as of 2026-12-03. Earlier versions were called the "Ohio Personal Privacy Act" (HB 376, 134th GA; HB 345, 135th GA). What Ohio does have:
 - **Breach notification (ORC 1349.19):** "personal information" = name joined to SSN, driver's license/state ID number, or account/card number with access code; notice within **45 days**.
 - **Ohio Data Protection Act (ORC 1354):** voluntary **safe harbor** — a written security program conforming to a recognized framework (e.g., NIST CSF) is an affirmative defense to data-breach tort claims. Cheap insurance for any Ohio-based operation holding personal data on a server.
+
+### App-store age-signal laws — 🔴 NEW TO REGISTRY (apply to app developers directly, no size threshold)
+- **🔴 Texas App Store Accountability Act (SB 2420, Bus. & Com. Code ch. 121) — in force since January 1, 2026.** District-court block paused by the Fifth Circuit June 4, 2026; Supreme Court left the pause in place July 6, 2026; no Fifth Circuit merits decision found as of 2026-12-03. Developers must: give the app (and each in-app purchase) an age rating and send it to each store; tell stores before significant changes to terms or privacy policy; use store data to verify each user's age category and, for minors, parental consent; use that data only for age/safety compliance, then delete it; not enforce terms against a minor who agreed without consent. Safe harbor for good-faith reliance on store data. Enforced as a deceptive trade practice. (Bill text read on capitol.texas.gov.)
+- **🔴 California Digital Age Assurance Act (AB 1043, ch. 675 Stats. 2025, plus AB 1856) — January 1, 2027.** At download/launch the developer must request the age-range signal from the OS or app store, treat it as the primary sign of age, and is then treated as **knowing** the user's age range — which can pull in COPPA (under 13) and CCPA consent rules (under 16). Use the signal only for compliance, minimum necessary, no sharing. Apps updated after Jan 1, 2026 and downloaded before Jan 1, 2027 must request a signal by July 1, 2027. "Application" is defined broadly — **desktop builds may be covered**. AG enforcement, $2,500 (negligent) / $7,500 (intentional) per affected child. (Secondary bill-text site and law-firm FAQ; confirm on leginfo.)
+- **🔴 Alabama App Store Accountability Act (HB 161) — January 1, 2027:** developers must use store age data, notify the store of material changes, get renewed parental consent for minors.
+- **🟡 Utah SB 142 (as amended by HB 498)** developer duties and private right of action ~May 6, 2027; **Louisiana HB 570 (as amended by HB 977)** ~July 1, 2027 (sources conflict on 2026 vs 2027 — verify). **Colorado SB 26-051** (age signal at first launch) January 1, 2028; **Illinois HB 5511** device age signals January 1, 2028.
+- **🔴 California AB 2561 — January 1, 2027:** an OS or app may not undo a user's privacy setting without consent; not tied to CCPA size thresholds.
+- (AL, UT, LA, CO, IL and AB 2561 items from the policy-changes watch baseline, 2026-11-30, secondary sources.)
+
+### Consumer health data laws — 🟡 NEW TO REGISTRY
+- **Washington My Health My Data Act (RCW 19.373) — in force (most businesses March 31, 2024; small businesses June 30, 2024).** "Consumer health data" is any personal information reasonably linkable to a person that identifies past, present or future physical or mental health — including "seeking health care services" and health facts **inferred** from other data (including by machine learning). The AG's FAQ says the test is the data, not whether the app is a health app, so a medical appointment typed into a general app plausibly fits. No small-business exemption (only a later start date). Duties: separate consent to collect and to share (unless necessary for the requested service); a separate consumer health data privacy policy linked from the homepage; access and deletion rights (including backups). **Private right of action** through the Consumer Protection Act. Open question for counsel: whether data that stays on the device, or is synced encrypted so the developer can't read it, is "collected" by the developer. (RCW text, bill report and atg.wa.gov FAQ read 2026-12-03.)
+- **Nevada SB 370** (March 31, 2024; no private right of action) and **Connecticut** health-data provisions (July 1, 2023; opt-in before sale) — similar. **New York** S929 vetoed Dec 2025; revised S9269 introduced 2026, not enacted as far as found. Maryland MODPA and Virginia's 2024 reproductive-health change also restrict health data (unverified). (Law-firm sources.)
+
+### State breach-notification laws (beyond Ohio) — 🟡 NEW TO REGISTRY
+All 50 states have one; they apply by where the affected **residents** live, not where the business is. Usual trigger: unauthorized acquisition of **unencrypted** personal information (24 states include medical information). Consumer deadlines: **30 days** — CA, CO, FL, NY, WA; 45 days — AL, AZ, IN, NM, OH, OR, RI, TN, VT, WI; 60 days — CT, DE, LA, SD, TX; the rest "without unreasonable delay." 36 states also require a report to the AG or another agency (often above 500 or 1,000 residents). Encryption is a near-universal safe harbor **unless the key was also taken** — so end-to-end encryption of synced data is the main control. (privacyrights.org 2026 survey and foley.com 2026, secondary; per-state chart not read.)
+
+### Encryption export rules (EAR) — 🟢 NEW TO REGISTRY
+Shipping an app with encryption to other countries (e.g., via Google Play) is an export. A consumer app using standard AES and TLS that meets the mass-market note is self-classified **5D992.c** — no classification request to BIS and no license except to embargoed or sanctioned destinations (15 CFR Part 746; use Play Console country exclusions). The annual self-classification report (740.17(e)(3), due **February 1**) now covers only mass-market components and certain hardware-derived software, so an ordinary end-user app most likely needs **no report** (confirm with counsel). Publicly available source code using only standard cryptography needs no BIS notice (742.15(b)). No change to 740.17 since April 19, 2024 or 742.15 since April 4, 2024. (15 CFR 740.17 and 742.15 read on ecfr.gov 2026-12-03; report-scope reading from a law-firm source.)
 
 ### Illinois — BIPA (Biometric Information Privacy Act)
 **Enforced by:** Private right of action (significant litigation risk)  
@@ -109,7 +129,7 @@ Applies to any collection or use of biometric identifiers (fingerprints, facial 
 ## Emerging / Watch Areas
 
 ### Federal Comprehensive Privacy Law
-🟡 APRA is dead. The current vehicle is the **SECURE Data Act** (H.R. 8413, House Energy & Commerce, introduced April 22, 2026) — would establish a single federal privacy law and **preempt the state patchwork**. Also introduced: Consumer Data Privacy and Security Act of 2026 (Senate). **No sign of passage as of 2026-11-16**; preemption scope is the key fight. Watch closely — passage would restructure this entire file.
+🟡 APRA is dead. The current vehicle is the **SECURE Data Act** (H.R. 8413, House Energy & Commerce, introduced April 22, 2026) — would establish a single federal privacy law and **preempt the state patchwork**. Status 2026-12-03: referred to Energy & Commerce and Judiciary, hearing June 3, 2026, no markup or vote (LegiScan, secondary; gives the introduction date as April 21). Also introduced: **S. 4211**, Consumer Data Privacy and Security Act of 2026 (Sen. Moran, March 25, 2026; Senate Commerce, no action). **No sign of passage**; preemption scope is the key fight. Watch closely — passage would restructure this entire file.
 
 ### AI-Specific Privacy Rules
 FTC has signaled that automated decision-making using personal data will face heightened scrutiny. Several states are moving on AI-specific rules that overlap with privacy (profiling, discrimination in automated decisions). California's CPPA ADMT regulations (effective Jan 1, 2026 — see CCPA section) are the most concrete. 🟡 Note: the December 2025 federal executive order pushing preemption of state AI laws (see ai_automation.md) creates uncertainty for state ADMT/profiling rules, but state laws remain enforceable unless a court or Congress says otherwise.
@@ -131,5 +151,5 @@ Several states have passed laws requiring data brokers to register and/or allow 
 
 ---
 
-*Last verified against: ftc.gov, federalregister.gov, consumerfinance.gov, cppa.ca.gov, congress.gov, ohioattorneygeneral.gov (2026-11-16; some state-law items via secondary sources — verify enacted texts)*  
-*Next scheduled check: 2026-12-01*
+*Last verified against: ecfr.gov, ftc.gov, govinfo.gov, capitol.texas.gov, lawfilesext.leg.wa.gov, atg.wa.gov (2026-12-03); federal bills via LegiScan and Ohio bill via legislature.ohio.gov (secondary); next-wave and app-store items partly from the policy-changes watch baseline (2026-11-30, secondary sources) — verify enacted texts. congress.gov not reached.*  
+*Next scheduled check: 2026-12-13*

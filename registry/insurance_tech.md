@@ -1,8 +1,8 @@
 ---
 domain: Insurance Technology
-version: 1.2
-last_verified: 2026-11-16
-next_check_due: 2026-12-01
+version: 1.3
+last_verified: 2026-12-03
+next_check_due: 2026-12-13
 sources: [naic.org, federalregister.gov, ecfr.gov]
 applies_to_projects: []
 quasi_governmental_source: true
@@ -47,7 +47,7 @@ Provides guidance on insurer use of AI/ML in underwriting, pricing, and claims. 
 - Must be able to explain decisions made by AI/ML models
 - Prohibition on proxy discrimination — using variables that are proxies for protected characteristics
 - Documentation requirements for AI model governance
-- 🟡 **Adoption update (Nov 2026): ~25 states** have formally adopted the bulletin (plus DC), with ~8 more in progress (July 2026 secondary count; NAIC's own tracker last dated May 1, 2026 — verify against naic.org map). Over half the country now has AI-in-insurance expectations in place; NAIC continues intensifying AI oversight work, including health-insurer AI use.
+- 🟡 **Adoption update (checked 2026-12-03 on NAIC's own map, dated November 13, 2026): 30 jurisdictions — 28 states plus DC and Puerto Rico** — have adopted the bulletin. California, Colorado and New York are listed separately as having their own insurance-AI rules. **Ohio is not on the adoption list.** Over half the country now has AI-in-insurance expectations in place; NAIC continues intensifying AI oversight work, including health-insurer AI use.
 
 **Status:** Broadly adopted. Treat as effectively binding for multi-state operations. Note: the December 2025 federal AI executive order's state-preemption push creates some uncertainty for state AI rules generally, but insurance regulation's state-based structure (McCarran-Ferguson) makes insurance AI bulletins comparatively insulated — continue complying.
 
@@ -125,7 +125,7 @@ Using third-party data sources (credit, public records, IoT, telematics) in unde
 
 ## Emerging / Watch Areas
 
-- **State AI bulletin adoption** — 24 states + DC as of early 2026; trajectory toward 40+ continues. NAIC is also intensifying AI oversight work (model governance, health-insurer AI use).
+- **State AI bulletin adoption** — 28 states + DC + PR per NAIC map of Nov 13, 2026 (Ohio not adopted); trajectory toward 40+ continues. NAIC is also intensifying AI oversight work (model governance, health-insurer AI use).
 - **🟡 GLBA/Safeguards enforcement** — FTC Safeguards Rule breach reporting (30-day notice for 500+ consumer breaches) has been live since May 2024 and applies to insurance agencies as financial institutions; FTC issued updated FAQ guidance June 2025. See privacy_data.md GLBA section.
 - **Embedded insurance** — new distribution model drawing regulatory attention. Affinity and embedded products face additional disclosure scrutiny.
 - **Parametric and usage-based insurance** — new product structures attracting regulatory examination of rating and underwriting rules.
@@ -147,5 +147,5 @@ Using third-party data sources (credit, public records, IoT, telematics) in unde
 
 ---
 
-*Last verified against: naic.org, federalregister.gov, ftc.gov (2026-11-16; adoption count via secondary source)*  
-*Next scheduled check: 2026-12-01*
+*Last verified against: naic.org adoption map (2026-12-03). Other items: nothing pending; federal items unchanged per this week's federal check.*  
+*Next scheduled check: 2026-12-13*

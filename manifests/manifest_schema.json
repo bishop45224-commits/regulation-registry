@@ -17,7 +17,7 @@
     "financial_services",
     "employment_tech"
   ],
-  "_domains_note": "Remove domains not relevant to this project. Available: privacy_data, ai_automation, insurance_tech, financial_services, employment_tech",
+  "_domains_note": "Remove domains not relevant to this project. Available: privacy_data, ai_automation, insurance_tech, financial_services, employment_tech, platform_rules, standards_frameworks. Filled-in project forms live in manifests/projects/.",
 
   "states": [],
   "_states_note": "Add state codes as strings for any state this project operates in. Example: ['OH', 'KY', 'IN']. Leave empty for federal-only scope.",
