@@ -28,7 +28,9 @@ import urllib.error
 # Configuration
 # ─────────────────────────────────────────────
 
-REGISTRY_ROOT = Path.home() / "regulatory"
+# The repo's own folder (the one holding registry/, sources/, scripts/).
+# Set REG_REGISTRY_ROOT to override, e.g. REG_REGISTRY_ROOT=~/regulatory
+REGISTRY_ROOT = Path(os.environ.get("REG_REGISTRY_ROOT", Path(__file__).resolve().parent.parent)).expanduser()
 REGISTRY_DIR  = REGISTRY_ROOT / "registry"
 SOURCES_DIR   = REGISTRY_ROOT / "sources"
 MANIFESTS_DIR = REGISTRY_ROOT / "manifests"
@@ -37,7 +39,7 @@ LOGS_DIR      = REGISTRY_ROOT / "logs"
 APPROVED_SOURCES_FILE = SOURCES_DIR / "approved_sources.json"
 STATE_SOURCES_FILE    = SOURCES_DIR / "state_sources.json"
 
-FRESHNESS_THRESHOLD_DAYS = 7    # New project check
+FRESHNESS_THRESHOLD_DAYS = 7    # New project check (also the weekly check cycle)
 BUILD_CYCLE_DAYS         = 30   # Active build check
 DORMANT_THRESHOLD_DAYS   = 60   # Dormant project re-check
 
@@ -234,11 +236,22 @@ def load_state_sources() -> dict:
     with open(STATE_SOURCES_FILE) as f:
         return json.load(f)
 
+# Project forms name registry domains ("privacy_data"); state_sources.json uses
+# short keys ("privacy"). Domains with no state agency key are skipped.
+STATE_DOMAIN_KEYS = {
+    "privacy_data":       "privacy",
+    "insurance_tech":     "insurance",
+    "financial_services": "financial",
+    "employment_tech":    "employment",
+}
+
 def activate_state(state_code: str, domains: list[str], project_name: str) -> dict:
     """
     Activate a state for specific domains on behalf of a project.
     Returns the activated sources for that state.
     """
+    domains = [STATE_DOMAIN_KEYS.get(d, d) for d in domains]
+    domains = [d for d in domains if d in ("privacy", "insurance", "financial", "employment")]
     state_code = state_code.upper()
     data = load_state_sources()
 
@@ -397,12 +410,14 @@ def run_update(project_manifest_path: Path = None, force: bool = False):
             domain_sources = approved_sources.get("federal", {}).get("sources", [])
 
         changes_found = False
+        sources_read = 0
         for source in domain_sources[:2]:  # Check first two sources per domain
             url = f"https://{source['domain']}"
             content = fetch_url(url, approved_domains)
 
             if not content:
                 continue
+            sources_read += 1
 
             content_hash = hash_content(content[:5000])  # Hash first 5k chars as fingerprint
 
@@ -428,12 +443,15 @@ def run_update(project_manifest_path: Path = None, force: bool = False):
             # Update stored hash
             hash_file.write_text(content_hash)
 
-        # Update last_verified in registry file
+        # Update last_verified in registry file — only if at least one source was read
         reg_file = REGISTRY_DIR / f"{domain}.md"
+        if sources_read == 0:
+            logging.warning(f"  ⚠️  No source could be read for {domain} — last_verified NOT updated")
+            continue
         if reg_file.exists():
             content = reg_file.read_text()
             today = datetime.now().strftime("%Y-%m-%d")
-            next_check = (datetime.now() + timedelta(days=30)).strftime("%Y-%m-%d")
+            next_check = (datetime.now() + timedelta(days=FRESHNESS_THRESHOLD_DAYS)).strftime("%Y-%m-%d")
 
             # Update dates in frontmatter
             lines = content.split("\n")
@@ -481,17 +499,11 @@ def run_update(project_manifest_path: Path = None, force: bool = False):
             logging.warning("Update 'launch.legal_review_complete' and 'launch.legal_review_date' in your manifest.")
             logging.warning("⚠️ " * 20)
 
-# ── Auto-commit and push changes to GitHub ──
+    # ── No automatic commit or push ──
+    # Changes are left in the working folder. Review them, commit them on a
+    # new branch and open a pull request; nothing goes to main without review.
     if material_changes or advisory_changes:
-        try:
-            import subprocess
-            commit_msg = f"chore: registry update {datetime.now().strftime('%Y-%m-%d')} — {len(material_changes)} material, {len(advisory_changes)} advisory"
-            subprocess.run(["git", "add", "-A"], cwd=REGISTRY_ROOT, check=True)
-            subprocess.run(["git", "commit", "-m", commit_msg], cwd=REGISTRY_ROOT, check=True)
-            subprocess.run(["git", "push"], cwd=REGISTRY_ROOT, check=True)
-            logging.info("✅ Registry changes committed and pushed to GitHub")
-        except Exception as e:
-            logging.warning(f"Git push failed — changes saved locally only: {e}")
+        logging.info("Changes are saved locally only. Commit them on a branch and open a pull request for review.")
 
     return {
         "material_changes": material_changes,

@@ -1,10 +1,10 @@
 ---
 domain: AI & Automation
-version: 1.3
-last_verified: 2026-11-16
-next_check_due: 2026-12-01
+version: 1.4
+last_verified: 2026-12-03
+next_check_due: 2026-12-13
 sources: [nist.gov, ftc.gov, federalregister.gov, congress.gov]
-applies_to_projects: []
+applies_to_projects: [skaisked]
 ---
 
 # AI & Automation Regulation Reference
@@ -42,9 +42,9 @@ The Oct 2023 Biden AI EO was **rescinded in January 2025** (EO 14179, "Removing 
 - FTC directed to issue a policy statement on when state laws requiring alterations to truthful AI model outputs are preempted by the FTC Act
 - Commerce directed to evaluate conditioning federal (e.g., broadband) funding on states not enacting "onerous" AI laws
 
-**🟡 FTC proposed policy statement — "Suppression of Accuracy in Artificial Intelligence Systems" (July 2026):** Published for comment July 7, 2026 (docket FTC-2026-0859; comments closed July 31). Theory: undisclosed ideological steering of AI outputs can be a deceptive omission under Section 5, and state laws that push companies toward such alteration (Colorado's revised AI act named) may be **impliedly preempted**. **Still proposed, not final, as of 2026-11-16**; the implied-preemption theory is untested in court and drew substantial pushback in comments.
+**🟡 FTC proposed policy statement — "Suppression of Accuracy in Artificial Intelligence Systems" (July 2026):** Published for comment July 7, 2026 (docket FTC-2026-0859; comments closed July 31). Theory: undisclosed ideological steering of AI outputs can be a deceptive omission under Section 5, and state laws that push companies toward such alteration (Colorado's revised AI act named) may be **impliedly preempted**. **Still proposed, not final, as of 2026-12-03** (ftc.gov release read; no final version found); the implied-preemption theory is untested in court and drew substantial pushback in comments.
 
-**Practical status:** An EO cannot itself overturn state law — state AI laws **remain enforceable** unless Congress or the courts act. No DOJ AI Litigation Task Force suit against a state had been found as of 2026-11-16. Continue complying with applicable state laws, but expect litigation and possible federal preemption legislation. Highest-volatility item in this registry.
+**Practical status:** An EO cannot itself overturn state law — state AI laws **remain enforceable** unless Congress or the courts act. No DOJ AI Litigation Task Force suit against a state had been found as of 2026-12-03. 🟡 However, DOJ **intervened on April 24, 2026 in xAI's lawsuit against Colorado's algorithmic-discrimination law** (Equal Protection argument; justice.gov release, which doesn't name the Task Force) — the first federal court move against a state AI law. Continue complying with applicable state laws, but expect litigation and possible federal preemption legislation. Highest-volatility item in this registry.
 
 ### Algorithmic Accountability
 No federal law yet, but multiple bills introduced. The Algorithmic Accountability Act (various versions) would require impact assessments for automated decision systems. Not passed as of this writing but has significant momentum.
@@ -67,7 +67,7 @@ AI used in hiring, promotion, or workforce management:
 - 🟡 EEOC's AI technical assistance documents (Title VII 2023, ADA 2022) were **removed from eeoc.gov in January 2025**. The underlying statutory obligations are unchanged — disparate impact from AI tools can still violate Title VII/ADA, and private plaintiffs and states can still sue.
 - NYC Local Law 144: Requires bias audits for automated employment decision tools (model for other jurisdictions)
 - Illinois AI Video Interview Act: Requires notice and consent for AI analysis of video interviews
-- 🔴 Illinois HB 3773 (amends IL Human Rights Act): **effective January 1, 2026** — prohibits AI use with discriminatory effect in employment decisions and requires notice to employees/applicants when AI is used. IDHR implementing rules in progress (draft notice rules published).
+- 🔴 Illinois HB 3773 (amends IL Human Rights Act): **effective January 1, 2026** — prohibits AI use with discriminatory effect in employment decisions and requires notice to employees/applicants when AI is used. IDHR's proposed implementing rules were **withdrawn June 26, 2026**; no new date (secondary sources, checked 2026-12-03).
 
 ---
 
@@ -93,11 +93,16 @@ Texas Responsible AI Governance Act (signed June 2025). Applies to anyone develo
 Responsible AI Safety and Education Act, signed December 19, 2025 and **amended by chapter amendment signed March 27, 2026** (the operative version). Frontier-model law converging with California's SB 53: large frontier developers must publish a "frontier AI framework" (same term as CA), file a disclosure statement with the regulator, and pay an assessment before developing/deploying a frontier model in New York. Oversight by a new office within the **Department of Financial Services** (rulemaking authority); NY AG has exclusive enforcement. Expect a federal preemption challenge.
 
 ### Utah — AI Policy Act (as amended 2025)
-Original 2024 act required disclosure that a consumer is interacting with generative AI. **As amended (SB 226/SB 332, 2025):** disclosure on clear request applies to regulated-occupation and consumer-transaction contexts; *prominent upfront* disclosure required only for "high-risk" generative AI interactions (sensitive data + advice for significant decisions). Safe harbor for regulatory mitigation. The Policy Act chapter carries a **July 1, 2027 repeal date** (commentators note the disclosure provisions codified separately may survive — verify against current Utah Code before relying). Additional 2026 Utah laws: Digital Content Provenance Standards Act (in force Jan 1, 2027).
+Original 2024 act required disclosure that a consumer is interacting with generative AI. **As amended (SB 226/SB 332, 2025):** disclosure on clear request applies to regulated-occupation and consumer-transaction contexts; *prominent upfront* disclosure required only for "high-risk" generative AI interactions (sensitive data + advice for significant decisions). Safe harbor for regulatory mitigation. The Policy Act chapter carries a **July 1, 2027 repeal date** (repeal set by Utah Code 63I-2-213(2), version effective May 7, 2025, read on le.utah.gov 2026-12-03; Chapter 72 sections carry May 6, 2026 versions, so the 2026 session amended them — a 2026 change to the repeal date was not ruled out. Disclosure provisions codified separately in 13-77 may survive). Additional 2026 Utah laws: Digital Content Provenance Standards Act (in force Jan 1, 2027).
 
 ### Other 2026-session state AI laws (🟡 verify before relying)
 - **California (2026 session):** two dozen+ privacy/AI bills signed, incl. **AB 1883** (bars workplace AI tools inferring employees' emotional states or collecting neural data — effective Jan 1, 2027)
-- **Washington:** generative AI disclosure law, effective Feb 1, 2027
+- **Washington E2SHB 1170 (ch. 167, Laws of 2026), effective Feb 1, 2027:** generative AI systems with >1 million monthly users publicly available in WA must embed provenance data in AI-made or altered images, video and audio; AG enforcement (session law read 2026-12-03). Not text.
+
+### Companion-chatbot laws that can reach a general assistant — 🔴 NEW TO REGISTRY (effective January 1, 2027)
+- **New York S9051-B (GBL Art. 48, ch. 368 of 2026), signed Oct 28, 2026, effective Jan 1, 2027:** a "covered AI companion" is any generative AI with a natural-language interface giving ongoing, adaptive responses — broad enough to reach an assistant inside a productivity app. Exemptions (customer service only; "efficiency improvements or research or technical assistance" only) count only if the bot **cannot respond on topics outside that purpose**. Bans "unsafe AI companion features" for minors (acting human or emotional, flattery, unprompted emotional questions, using health or personal information from a prior session or more than 12 hours earlier, encouraging secrecy) unless reasonable age assurance (more than one method, one without government ID, not self-declaration, data deleted promptly) shows the user is an adult. AG enforcement, up to $25,000 per violation. Practical reading: keep those features off by default, or add age assurance before turning them on. (Bill text read on nysenate.gov 2026-12-03.)
+- **Washington ESHB 2225 (ch. 168, Laws of 2026), effective Jan 1, 2027:** companion chatbots must say they are not human, protect minors and have a suicide-response protocol; private suits via the Consumer Protection Act. Excludes business operational, productivity or customer-service bots **only if** they don't keep a relationship going across sessions and don't produce outputs "likely to elicit emotional responses." (Session law read 2026-12-03.)
+- **California SB 243** (above) and **SB 1119** (minors, earliest parts Jan 1, 2027); **Oregon SB 1546** (productivity software expressly excluded); **Connecticut SB 5** companion parts Jan 1, 2027 (narrow task-specific tools excluded). Source: policy-changes watch baseline, 2026-11-30 (secondary sources).
 
 ### Texas, Virginia, Connecticut, Montana
 Privacy laws include provisions on profiling and automated decisions — opt-out rights required.
@@ -116,7 +121,7 @@ Privacy laws include provisions on profiling and automated decisions — opt-out
 - Telephone Consumer Protection Act (TCPA): Strict rules on automated calls and texts. Requires prior express written consent for marketing. Significant litigation risk.
 - CAN-SPAM: Applies to commercial email. Opt-out mechanisms required.
 - 🔴 **CORRECTION — one-to-one consent rule is DEAD:** The Eleventh Circuit vacated the FCC's one-to-one consent rule (*Insurance Marketing Coalition v. FCC*, Jan 24, 2025) and the FCC formally repealed the language. Lead-gen consent standard reverts to pre-2023 status quo: prior express written consent, no one-to-one constraint.
-- 🟡 **Consent revocation rules:** Most of the FCC's 2024 revocation order took effect April 11, 2025 (honor reasonable opt-out methods, 10-business-day processing window, expanded opt-out keywords). The "revoke-all" provision (one revocation cuts off all unrelated calls/texts) has been **delayed to January 31, 2027** and may be modified.
+- 🟡 **Consent revocation rules:** Most of the FCC's 2024 revocation order took effect April 11, 2025 (honor reasonable opt-out methods, 10-business-day processing window, expanded opt-out keywords). **Changed (checked 2026-12-03):** the "revoke-all" provision was **replaced** by FCC 26-67 (91 FR 67214, Oct 26, 2026), **effective November 25, 2026**: an opt-out from informational calls/texts can be limited to that category, while an opt-out from marketing still covers all of that caller's marketing. A further proposal (91 FR 67239) asks about restoring revoke-all and cutting the honor window to 7 business days; reply comments due **December 28, 2026**. (Read on govinfo.gov, the official GPO copy.)
 
 ### Bot Disclosure
 California B.O.T. Disclosure Act: Bots communicating with Californians in commerce must disclose they are not human. Several other states have similar or pending laws.
@@ -127,9 +132,9 @@ California B.O.T. Disclosure Act: Bots communicating with Californians in commer
 
 - **🔴 Federal preemption fight** — the Dec 2025 EO, DOJ AI Litigation Task Force, and pending FTC preemption policy statement are the dominant storyline. Congress may attach AI preemption to must-pass legislation. State compliance obligations could shift quickly.
 - **Federal AI legislation** — multiple bills active in Congress; preemption-focused proposals now most likely vehicle.
-- **🔴 EU AI Act + Digital Omnibus (updated):** Article 50 transparency obligations (tell people they're dealing with AI; label deepfakes) **in force since August 2, 2026** — NOT delayed. The **Digital Omnibus on AI** (Council final approval June 29, 2026) postponed the high-risk obligations: Annex III standalone systems to **December 2, 2027**, Annex I embedded/regulated-product AI to **August 2, 2028**. Art. 50(2) machine-readable marking of AI-generated content for systems already on the market before Aug 2, 2026 applies from **~December 2, 2026** (sources differ slightly — read the Official Journal text before relying). Commission Art. 50 guidelines adopted July 20, 2026. Applies to anyone offering AI-enabled products in the EU.
+- **🔴 EU AI Act + Digital Omnibus (updated):** Article 50 transparency obligations (tell people they're dealing with AI; label deepfakes) **in force since August 2, 2026** — NOT delayed. The **Digital Omnibus on AI** (Council final approval June 29, 2026) postponed the high-risk obligations: Annex III standalone systems to **December 2, 2027**, Annex I embedded/regulated-product AI to **August 2, 2028**. Art. 50(2) machine-readable marking of AI-generated content for systems already on the market before Aug 2, 2026 **now applies (since December 2, 2026)** — the Omnibus is Regulation (EU) 2026/1744, OJ July 24, 2026, in force July 27, 2026 (checked 2026-12-03 via secondary sources; EUR-Lex not read). Commission Art. 50 guidelines adopted July 20, 2026. Applies to anyone offering AI-enabled products in the EU.
 - **Liability for AI outputs** — courts and legislatures actively working on questions of who bears liability for harmful AI-generated content or decisions.
-- **AI in insurance** — NAIC model bulletin now adopted by 24 states + DC (see insurance_tech.md).
+- **AI in insurance** — NAIC model bulletin now adopted by 28 states + DC + Puerto Rico per NAIC's map dated Nov 13, 2026 (see insurance_tech.md).
 - **State session wave** — more state AI bills passing despite federal pressure; re-check state list monthly.
 
 ---
@@ -146,5 +151,5 @@ California B.O.T. Disclosure Act: Bots communicating with Californians in commer
 
 ---
 
-*Last verified against: nist.gov, ftc.gov, federalregister.gov, governor.ny.gov, le.utah.gov, EU sources (secondary — see note) (2026-11-16)*  
-*Next scheduled check: 2026-12-01*
+*Last verified against: nist.gov, ftc.gov, govinfo.gov (official FR copy), justice.gov, nysenate.gov, lawfilesext.leg.wa.gov, le.utah.gov (2026-12-03); EU and IDHR items via secondary sources; federalregister.gov search refused automated fetch. Companion-chatbot items partly from the policy-changes watch baseline (2026-11-30).*  
+*Next scheduled check: 2026-12-13*
