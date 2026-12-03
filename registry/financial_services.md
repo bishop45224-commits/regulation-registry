@@ -120,5 +120,5 @@ FinCEN's interim final rule (March 26, 2025) removed BOI reporting requirements 
 
 ---
 
-*Last verified against: federalregister.gov (incl. public-inspection copies), sec.gov, consumerfinance.gov (2026-12-03); occ.gov, OIRA status and CLARITY status via secondary sources (not on the whitelist). congress.gov not reached.*  
+*Last verified against: federalregister.gov (incl. public-inspection copies), sec.gov, consumerfinance.gov (2026-12-03); occ.gov (added to the whitelist 2026-12-03); OIRA status and CLARITY status via secondary sources (not on the whitelist). congress.gov not reached.*  
 *Next scheduled check: 2026-12-13*

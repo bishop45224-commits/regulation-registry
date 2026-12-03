@@ -111,7 +111,7 @@ The update script **only pulls from domains on the approved whitelist** in `sour
 - Tier 2 (Domain agencies): ftc.gov, nist.gov, cftc.gov, sec.gov, dol.gov, eeoc.gov, consumerfinance.gov
 - Tier 2.5 (Quasi-governmental): naic.org — weight accordingly
 
-Files also cite sources that are not on the whitelist (state agencies, Google Play policy pages, fincen.gov, occ.gov, iso.org, aicpa-cima.com). Those are read by hand during the weekly check and labelled in each file's footer; the script never fetches them.
+Since v1.1 (2026-12-03) the whitelist also holds the sites the registry files cite: govinfo.gov, justice.gov and occ.gov; the state legislature and attorney-general sites in `state_official`; and two non-regulatory groups, `platform_rules` (Google Play, Android, Gemma, Hugging Face, Microsoft Store pages) and `standards_frameworks` (iso.org, aicpa-cima.com). Entries marked `non_regulatory` are platform or standards-body rules, not law. Secondary sources such as law-firm or advocacy summaries stay off the list and are only used to find a primary source.
 
 ---
 

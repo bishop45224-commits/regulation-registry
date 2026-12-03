@@ -1,56 +1,239 @@
 {
   "_meta": {
-    "last_updated": "2026-05-02",
-    "version": "1.0",
-    "note": "Only domains listed here may be queried by the update script. No open web crawling permitted."
+    "last_updated": "2026-12-03",
+    "version": "1.1",
+    "note": "Only domains listed here may be queried by the update script. No open web crawling permitted. v1.1 (2026-12-03) adds the official and platform sites the registry files already cite; entries marked non_regulatory are platform or standards-body pages, not law."
   },
   "federal": {
     "label": "Federal Primary Sources",
     "tier": 1,
     "sources": [
-      { "name": "Federal Register",     "domain": "federalregister.gov",       "note": "All federal rules, proposed rules, and notices" },
-      { "name": "Regulations.gov",      "domain": "regulations.gov",           "note": "Active rulemaking and public comment periods" },
-      { "name": "Congress.gov",         "domain": "congress.gov",              "note": "Legislation tracking" },
-      { "name": "eCFR",                 "domain": "ecfr.gov",                  "note": "Current codified federal regulations" }
+      {
+        "name": "Federal Register",
+        "domain": "federalregister.gov",
+        "note": "All federal rules, proposed rules, and notices"
+      },
+      {
+        "name": "Regulations.gov",
+        "domain": "regulations.gov",
+        "note": "Active rulemaking and public comment periods"
+      },
+      {
+        "name": "Congress.gov",
+        "domain": "congress.gov",
+        "note": "Legislation tracking"
+      },
+      {
+        "name": "eCFR",
+        "domain": "ecfr.gov",
+        "note": "Current codified federal regulations"
+      },
+      {
+        "name": "GovInfo",
+        "domain": "govinfo.gov",
+        "note": "Official published text of federal laws and Federal Register documents",
+        "added": "2026-12-03"
+      },
+      {
+        "name": "Department of Justice",
+        "domain": "justice.gov",
+        "note": "DOJ filings and statements, e.g. xAI v. Colorado intervention",
+        "added": "2026-12-03"
+      }
     ]
   },
   "privacy_data": {
     "label": "Privacy & Data",
     "tier": 2,
     "sources": [
-      { "name": "FTC",                  "domain": "ftc.gov",                   "note": "Federal Trade Commission — primary federal privacy enforcement" },
-      { "name": "CFPB",                 "domain": "consumerfinance.gov",       "note": "Consumer Financial Protection Bureau — financial data" }
+      {
+        "name": "FTC",
+        "domain": "ftc.gov",
+        "note": "Federal Trade Commission — primary federal privacy enforcement"
+      },
+      {
+        "name": "CFPB",
+        "domain": "consumerfinance.gov",
+        "note": "Consumer Financial Protection Bureau — financial data"
+      }
     ]
   },
   "ai_automation": {
     "label": "AI & Automation",
     "tier": 2,
     "sources": [
-      { "name": "NIST",                 "domain": "nist.gov",                  "note": "AI Risk Management Framework and guidance" },
-      { "name": "FTC",                  "domain": "ftc.gov",                   "note": "FTC AI enforcement and guidance (shared with privacy)" }
+      {
+        "name": "NIST",
+        "domain": "nist.gov",
+        "note": "AI Risk Management Framework and guidance"
+      },
+      {
+        "name": "FTC",
+        "domain": "ftc.gov",
+        "note": "FTC AI enforcement and guidance (shared with privacy)"
+      }
     ]
   },
   "insurance_tech": {
     "label": "Insurance Technology",
     "tier": 2,
     "sources": [
-      { "name": "NAIC",                 "domain": "naic.org",                  "note": "TIER 2.5 — quasi-governmental. Model laws adopted by states. Weight accordingly.", "quasi_governmental": true }
+      {
+        "name": "NAIC",
+        "domain": "naic.org",
+        "note": "TIER 2.5 — quasi-governmental. Model laws adopted by states. Weight accordingly.",
+        "quasi_governmental": true
+      }
     ]
   },
   "financial_services": {
     "label": "Financial Services",
     "tier": 2,
     "sources": [
-      { "name": "CFTC",                 "domain": "cftc.gov",                  "note": "Commodity Futures Trading Commission" },
-      { "name": "SEC",                  "domain": "sec.gov",                   "note": "Securities and Exchange Commission" }
+      {
+        "name": "CFTC",
+        "domain": "cftc.gov",
+        "note": "Commodity Futures Trading Commission"
+      },
+      {
+        "name": "SEC",
+        "domain": "sec.gov",
+        "note": "Securities and Exchange Commission"
+      },
+      {
+        "name": "OCC",
+        "domain": "occ.gov",
+        "note": "Office of the Comptroller of the Currency, GENIUS Act rulemaking",
+        "added": "2026-12-03"
+      }
     ]
   },
   "employment_tech": {
     "label": "Employment & Labor",
     "tier": 2,
     "sources": [
-      { "name": "DOL",                  "domain": "dol.gov",                   "note": "Department of Labor" },
-      { "name": "EEOC",                 "domain": "eeoc.gov",                  "note": "Equal Employment Opportunity Commission" }
+      {
+        "name": "DOL",
+        "domain": "dol.gov",
+        "note": "Department of Labor"
+      },
+      {
+        "name": "EEOC",
+        "domain": "eeoc.gov",
+        "note": "Equal Employment Opportunity Commission"
+      }
+    ]
+  },
+  "state_official": {
+    "label": "State Legislatures and Agencies (cited in registry files)",
+    "tier": 2,
+    "sources": [
+      {
+        "name": "New York Senate",
+        "domain": "nysenate.gov",
+        "note": "NY bill text and status",
+        "added": "2026-12-03"
+      },
+      {
+        "name": "Utah Legislature",
+        "domain": "le.utah.gov",
+        "note": "UT bill text and status",
+        "added": "2026-12-03"
+      },
+      {
+        "name": "Washington Legislature",
+        "domain": "leg.wa.gov",
+        "note": "WA bill text (incl. lawfilesext.leg.wa.gov)",
+        "added": "2026-12-03"
+      },
+      {
+        "name": "Washington Attorney General",
+        "domain": "atg.wa.gov",
+        "note": "WA My Health My Data guidance",
+        "added": "2026-12-03"
+      },
+      {
+        "name": "Texas Legislature Online",
+        "domain": "capitol.texas.gov",
+        "note": "TX bill text and status",
+        "added": "2026-12-03"
+      },
+      {
+        "name": "Ohio Legislature",
+        "domain": "legislature.ohio.gov",
+        "note": "OH bill text and status (SkaiSked home state)",
+        "added": "2026-12-03"
+      }
+    ]
+  },
+  "platform_rules": {
+    "label": "Platform Operator Policies",
+    "tier": 3,
+    "non_regulatory": true,
+    "sources": [
+      {
+        "name": "Google Play Console Help",
+        "domain": "support.google.com",
+        "note": "Play developer policy and deadlines. Non-regulatory.",
+        "non_regulatory": true,
+        "added": "2026-12-03"
+      },
+      {
+        "name": "Android Developers",
+        "domain": "developer.android.com",
+        "note": "Target API, 16 KB pages, AppFunctions. Non-regulatory.",
+        "non_regulatory": true,
+        "added": "2026-12-03"
+      },
+      {
+        "name": "Google Developers",
+        "domain": "developers.google.com",
+        "note": "Google developer policies. Non-regulatory.",
+        "non_regulatory": true,
+        "added": "2026-12-03"
+      },
+      {
+        "name": "Google AI for Developers",
+        "domain": "ai.google.dev",
+        "note": "Gemma terms and prohibited use policy. Non-regulatory.",
+        "non_regulatory": true,
+        "added": "2026-12-03"
+      },
+      {
+        "name": "Hugging Face",
+        "domain": "huggingface.co",
+        "note": "Model licences (e.g. Qwen). Non-regulatory.",
+        "non_regulatory": true,
+        "added": "2026-12-03"
+      },
+      {
+        "name": "Microsoft Learn",
+        "domain": "learn.microsoft.com",
+        "note": "Microsoft Store policies. Non-regulatory.",
+        "non_regulatory": true,
+        "added": "2026-12-03"
+      }
+    ]
+  },
+  "standards_frameworks": {
+    "label": "Standards Bodies",
+    "tier": 3,
+    "non_regulatory": true,
+    "sources": [
+      {
+        "name": "ISO",
+        "domain": "iso.org",
+        "note": "ISO/IEC 27001, 42001 status. Non-regulatory.",
+        "non_regulatory": true,
+        "added": "2026-12-03"
+      },
+      {
+        "name": "AICPA & CIMA",
+        "domain": "aicpa-cima.com",
+        "note": "SOC 2 Trust Services Criteria. Non-regulatory.",
+        "non_regulatory": true,
+        "added": "2026-12-03"
+      }
     ]
   }
 }

@@ -11,7 +11,7 @@ applies_to_projects: [skaisked]
 # Standards & Assurance Frameworks Reference
 
 > **Scope:** Voluntary certification and attestation frameworks (ISO, SOC, NIST) that overlap with, help satisfy, or are contractually demanded alongside the legal obligations tracked in this registry.
-> **Source Note:** ⚠️ These are NOT laws or regulations. They come from standards bodies (ISO), the AICPA (SOC), and NIST (voluntary frameworks). They will never surface from the approved government-source whitelist — this file must be maintained manually or via separately approved sources (iso.org, aicpa-cima.com, nist.gov).
+> **Source Note:** ⚠️ These are NOT laws or regulations. They come from standards bodies (ISO), the AICPA (SOC), and NIST (voluntary frameworks). They are on the approved whitelist only as non-regulatory sources (iso.org and aicpa-cima.com added 2026-12-03; nist.gov already listed).
 > **Why they're in the registry anyway:** (1) Customers, carriers, and enterprise procurement demand them contractually even where no law requires them. (2) Regulators and courts increasingly treat them as evidence of the standard of care. (3) Some laws now reference them directly (e.g., TRAIGA's NIST AI RMF safe harbor; Illinois SB 315's independent audit mandate).
 > **Reminder:** This is a reference, not legal advice. Get qualified review before commercial launch.
 
@@ -78,5 +78,5 @@ Voluntary; not certifiable — but the most legally significant framework in thi
 
 ---
 
-*Non-regulatory reference. Sources: nist.gov and naic.org (2026-12-03); aicpa-cima.com and iso.org (not on approved whitelist — manual verification; not re-read 2026-12-03, nothing pending).*
+*Non-regulatory reference. Sources: nist.gov and naic.org (2026-12-03); aicpa-cima.com and iso.org (added to the whitelist 2026-12-03 as non-regulatory; not re-read 2026-12-03, nothing pending).*
 *Next scheduled check: 2026-12-13*

@@ -11,6 +11,7 @@ Each weekly check adds an entry: what changed (🟢 informational · 🟡 adviso
 - `manifest_schema.json`: lists all 7 domains; forms live in `manifests/projects/`.
 - `scripts/reg_update.py`: no longer commits or pushes to main (changes go through a pull request); finds the repo from its own folder (or `REG_REGISTRY_ROOT`); doesn't mark a file checked when no source could be read; next check 7 days out; state activation now accepts form names like `privacy_data`.
 - README brought up to date (7 files, weekly check by pull request, CHANGELOG, project forms).
+- `sources/approved_sources.json` v1.1: added the sites the registry files already cite, on Alvertis's go-ahead. Federal: govinfo.gov, justice.gov; financial: occ.gov; new `state_official` group: nysenate.gov, le.utah.gov, leg.wa.gov, atg.wa.gov, capitol.texas.gov, legislature.ohio.gov; new non-regulatory `platform_rules` group: support.google.com, developer.android.com, developers.google.com, ai.google.dev, huggingface.co, learn.microsoft.com; new non-regulatory `standards_frameworks` group: iso.org, aicpa-cima.com. Left off: secondary summaries (privacyrights.org, foley.com). Footers and README updated to match.
 - Mismatches fixed: NAIC AI bulletin count (was 24 or ~25 states in different files); standards_frameworks footer dates (said July 7 / Aug 1) and "other five registry files."
 
 ### 🔴 Material

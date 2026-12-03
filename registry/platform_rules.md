@@ -11,7 +11,7 @@ applies_to_projects: [skaisked]
 # Platform & Partner Rules Reference
 
 > **Scope:** App store, API, and AI-provider rules that are not laws but are binding by contract — violating them means removal from the platform, not a fine. Companion to standards_frameworks.md.
-> **Source Note:** ⚠️ These come from platform operators (Google, Apple, AI providers), not government sources, and change on the platforms' own schedules — often faster than law. They will never surface from the government-source whitelist; verify against the platform's own policy pages, not summaries.
+> **Source Note:** ⚠️ These come from platform operators (Google, Apple, AI providers), not government sources, and change on the platforms' own schedules — often faster than law. They are on the approved whitelist only as non-regulatory sources (added 2026-12-03); verify against the platform's own policy pages, not summaries.
 > **Why they're in the registry:** For a consumer app, platform rules are usually the first "regulator" encountered — Play Store review happens before any AG ever looks. Several platform rules also operationalize legal obligations (consent, disclosure, data safety).
 > **Reminder:** This is a reference, not legal advice. Get qualified review before commercial launch.
 
@@ -90,5 +90,5 @@ No central store policy tracked; distribution-specific stores (e.g., Flathub, Sn
 
 ---
 
-*Sources: Google Play, Gemma, Qwen and Microsoft items taken from the policy-changes watch (baseline read 2026-11-30 on support.google.com, developer.android.com, ai.google.dev, huggingface.co, learn.microsoft.com; weekly check 2026-12-01 found no change). The July 15, 2026 Play announcement that extends User Data rules to third-party AI tools is now confirmed on Google's own page (support.google.com/googleplay/android-developer/answer/17134731). None of these sites is on the approved whitelist.*
+*Sources: Google Play, Gemma, Qwen and Microsoft items taken from the policy-changes watch (baseline read 2026-11-30 on support.google.com, developer.android.com, ai.google.dev, huggingface.co, learn.microsoft.com; weekly check 2026-12-01 found no change). The July 15, 2026 Play announcement that extends User Data rules to third-party AI tools is now confirmed on Google's own page (support.google.com/googleplay/android-developer/answer/17134731). All of these sites were added to the approved whitelist on 2026-12-03 as non-regulatory sources.*
 *Next scheduled check: 2026-12-13*
