@@ -1,8 +1,8 @@
 ---
 domain: Platform & Partner Rules (Non-Regulatory, Binding by Contract)
-version: 1.1
-last_verified: 2026-12-03
-next_check_due: 2026-12-13
+version: 1.2
+last_verified: 2026-12-13
+next_check_due: 2026-12-20
 sources: [support.google.com, developer.android.com, developers.google.com, ai.google.dev, huggingface.co, learn.microsoft.com]
 non_regulatory: true
 applies_to_projects: [skaisked]
@@ -90,5 +90,5 @@ No central store policy tracked; distribution-specific stores (e.g., Flathub, Sn
 
 ---
 
-*Sources: Google Play, Gemma, Qwen and Microsoft items taken from the policy-changes watch (baseline read 2026-11-30 on support.google.com, developer.android.com, ai.google.dev, huggingface.co, learn.microsoft.com; weekly check 2026-12-01 found no change). The July 15, 2026 Play announcement that extends User Data rules to third-party AI tools is now confirmed on Google's own page (support.google.com/googleplay/android-developer/answer/17134731). All of these sites were added to the approved whitelist on 2026-12-03 as non-regulatory sources.*
-*Next scheduled check: 2026-12-13*
+*Sources: Google Play, Gemma, Qwen and Microsoft items taken from the policy-changes watch (baseline read 2026-11-30 on support.google.com, developer.android.com, ai.google.dev, huggingface.co, learn.microsoft.com; weekly check 2026-12-01 found no change; urgent check 2026-12-07 again found no change to Play deadlines, the Gemma terms or the Qwen licence). The July 15, 2026 Play announcement that extends User Data rules to third-party AI tools is now confirmed on Google's own page (support.google.com/googleplay/android-developer/answer/17134731). All of these sites were added to the approved whitelist on 2026-12-03 as non-regulatory sources.*
+*Next scheduled check: 2026-12-20*

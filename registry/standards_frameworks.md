@@ -1,8 +1,8 @@
 ---
 domain: Security & Assurance Frameworks (Non-Regulatory)
-version: 1.2
-last_verified: 2026-12-03
-next_check_due: 2026-12-13
+version: 1.3
+last_verified: 2026-12-13
+next_check_due: 2026-12-20
 sources: [nist.gov, ftc.gov, naic.org]
 non_regulatory: true
 applies_to_projects: [skaisked]
@@ -49,10 +49,11 @@ Voluntary; not certifiable. Common language for security programs (Govern, Ident
 ### NIST AI Risk Management Framework (AI RMF 1.0 + Generative AI Profile)
 Voluntary; not certifiable — but the most legally significant framework in this file for AI work:
 - **TRAIGA (TX):** substantial compliance with the current NIST AI RMF (incl. GenAI Profile) is an affirmative defense.
-- **NAIC AI Model Bulletin (28 states + DC + PR, NAIC map Nov 13, 2026):** model-governance expectations track AI RMF structure.
+- **NAIC AI Model Bulletin (28 states + DC + PR, NAIC map Dec 3, 2026):** model-governance expectations track AI RMF structure.
 - **Colorado SB 26-189 / CPPA ADMT rules:** documentation and governance expectations align with RMF functions.
 - Referenced in federal procurement and enforcement conversations as the standard of care.
-- 🟢 **Status (checked 2026-12-03 on nist.gov):** still AI RMF 1.0; NIST says it "is being revised as part of the White House AI Action Plan," no draft or date yet. Latest related item: a concept note (Apr 7, 2026) for a Critical Infrastructure Profile.
+- 🟡 **Revision draft out (checked 2026-12-13 on nist.gov):** on **December 9, 2026** NIST released an initial public draft of the first update, renamed the **"Super Intelligence Risk Management Framework (SI RMF) 2.0" (NIST SP 2400-101)**. **Comments due February 8, 2027.** AI RMF 1.0 stays the published version until a final is issued, so laws that point to it (TRAIGA's safe harbor) still mean 1.0 for now. Read what changes before the final; a governance plan built on 1.0 may need updating.
+- 🟢 NIST CSF 2.0 core unchanged (checked 2026-12-13); only a sector profile draft (semiconductor manufacturing) is new.
 
 ---
 
@@ -78,5 +79,5 @@ Voluntary; not certifiable — but the most legally significant framework in thi
 
 ---
 
-*Non-regulatory reference. Sources: nist.gov and naic.org (2026-12-03); aicpa-cima.com and iso.org (added to the whitelist 2026-12-03 as non-regulatory; not re-read 2026-12-03, nothing pending).*
-*Next scheduled check: 2026-12-13*
+*Non-regulatory reference. Sources: nist.gov and naic.org (2026-12-13); aicpa-cima.com and iso.org (added to the whitelist 2026-12-03 as non-regulatory; not re-read 2026-12-03, nothing pending).*
+*Next scheduled check: 2026-12-20*

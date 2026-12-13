@@ -1,8 +1,8 @@
 ---
 domain: Employment & Labor Technology
-version: 1.3
-last_verified: 2026-12-03
-next_check_due: 2026-12-13
+version: 1.4
+last_verified: 2026-12-13
+next_check_due: 2026-12-20
 sources: [dol.gov, eeoc.gov, federalregister.gov, ecfr.gov]
 applies_to_projects: []
 ---
@@ -39,7 +39,7 @@ Governs minimum wage, overtime, and child labor. Critical for:
 - Overtime eligibility determination
 - Record-keeping requirements
 
-**🔴 Highly relevant — contractor rule reversal in progress:** DOL announced (Field Assistance Bulletin 2025-1, May 2025) it will **not enforce** the Biden-era 2024 independent contractor rule and has reverted to the earlier framework in investigations. A proposed rule to formally rescind and replace it (reviving the 2021 two-core-factor test: control and opportunity for profit/loss) was published Feb 27, 2026 (91 FR 9932, RIN 1235-AA46); comments closed April 28, 2026. 🟡 **FINAL RULE (checked 2026-12-03):** DOL announced the final rule **November 19, 2026** (FR Doc. 2026-23777, published Nov 23, 2026). It rescinds the 2024 rule and restores the 2021-style test built on two core factors (control; opportunity for profit or loss), and also covers FMLA and MSPA. Effective 60 days after publication — about **January 22, 2027** (date computed; confirm on the published rule). Caution: courts and private plaintiffs may still apply their own economic-reality analyses — classification risk has NOT disappeared.
+**🔴 Highly relevant — contractor rule reversal in progress:** DOL announced (Field Assistance Bulletin 2025-1, May 2025) it will **not enforce** the Biden-era 2024 independent contractor rule and has reverted to the earlier framework in investigations. A proposed rule to formally rescind and replace it (reviving the 2021 two-core-factor test: control and opportunity for profit/loss) was published Feb 27, 2026 (91 FR 9932, RIN 1235-AA46); comments closed April 28, 2026. 🟡 **FINAL RULE (checked 2026-12-03):** DOL announced the final rule **November 19, 2026** (FR Doc. 2026-23777, published Nov 23, 2026). It rescinds the 2024 rule and restores the 2021-style test built on two core factors (control; opportunity for profit or loss), and also covers FMLA and MSPA. **Effective January 22, 2027** (confirmed 2026-12-13 in the rule's DATES section, 91 FR 75646, govinfo.gov). Caution: courts and private plaintiffs may still apply their own economic-reality analyses — classification risk has NOT disappeared.
 
 ### National Labor Relations Act (NLRA)
 **Enforced by:** NLRB  
@@ -56,6 +56,7 @@ Requires 60-day notice before mass layoffs (100+ employees) or plant closings. G
 **Sources:** EEOC, DOL, state laws  
 Use of AI in recruiting, screening, or hiring:
 - 🟡 **EEOC AI guidance removed (Jan 2025):** The EEOC's Title VII (2023) and ADA (2022) AI technical assistance documents were taken down under new leadership; DOL AI guidance similarly rolled back. **The statutes are unchanged** — disparate impact from AI tools can still violate Title VII, and private plaintiffs, state AGs, and future administrations can still enforce. Continue bias testing.
+- 🟡 **EEOC final rules approved Dec 8, 2026 (checked 2026-12-13 on eeoc.gov; not yet in the Federal Register):** (a) rescinds the selection standards in the Uniform Guidelines on Employee Selection Procedures (29 CFR 1607), effective 30 days after publication — Title VII disparate-impact liability itself remains; (b) rescinds the annual EEO-1 through EEO-6 race and sex reports, effective 60 days after publication. Fewer federal benchmarks for testing hiring tools, but the legal risk of biased tools is unchanged.
 - Employers responsible for outcomes of third-party AI hiring tools
 - ADA implicated if AI screens based on disability-correlated characteristics
 - NYC Local Law 144 (effective 2023): Requires annual bias audits for automated employment decision tools. First major law of its kind — model for other jurisdictions.
@@ -79,7 +80,7 @@ Remote work and employee monitoring technology:
 
 ### Gig / Platform Work
 **Highly active area:**
-- DOL independent contractor test — 2024 multi-factor rule being replaced by the 2026 final rule (two core factors, effective ~Jan 22, 2027; see FLSA section)
+- DOL independent contractor test — 2024 multi-factor rule being replaced by the 2026 final rule (two core factors, effective Jan 22, 2027; see FLSA section)
 - Several states (CA AB5, NY, NJ) have passed laws reclassifying many gig workers as employees
 - Misclassification risk: wage and hour liability, benefits obligations, tax liability
 - If building a platform that engages workers, classification analysis is essential before launch
@@ -123,5 +124,6 @@ Remote work and employee monitoring technology:
 
 ---
 
-*Last verified against: dol.gov, federalregister.gov (public-inspection copy), ftc.gov (2026-12-03); IDHR rule status via secondary sources. eeoc.gov: nothing pending to check.*  
-*Next scheduled check: 2026-12-13*
+*Last verified 2026-12-13 against: govinfo.gov (contractor rule), eeoc.gov, dol.gov (dol.gov newsroom list stale).*  
+*Earlier: dol.gov, federalregister.gov (public-inspection copy), ftc.gov (2026-12-03); IDHR rule status via secondary sources. eeoc.gov: nothing pending to check.*  
+*Next scheduled check: 2026-12-20*

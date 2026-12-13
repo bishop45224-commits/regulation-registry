@@ -1,8 +1,8 @@
 ---
 domain: Financial Services
-version: 1.3
-last_verified: 2026-12-03
-next_check_due: 2026-12-13
+version: 1.4
+last_verified: 2026-12-13
+next_check_due: 2026-12-20
 sources: [cftc.gov, sec.gov, federalregister.gov, ecfr.gov, consumerfinance.gov]
 applies_to_projects: []
 ---
@@ -84,8 +84,8 @@ FinCEN's interim final rule (March 26, 2025) removed BOI reporting requirements 
 - Real-time payments: FedNow and RTP network participation has compliance requirements
 
 ### Digital Assets / Cryptocurrency
-- **🔴 GENIUS Act (signed July 18, 2025) — implementation update (Nov 2026):** First federal stablecoin law. Only "permitted issuers" (insured-depository subsidiaries, federal-qualified nonbanks, or state-qualified issuers) may issue payment stablecoins for U.S. persons; 1:1 liquid reserves and monthly public reserve disclosures. **OCC final rule adopted October 21, 2026 (Bulletin 2026-50), effective January 18, 2027** — the first federal rulebook for bank and nonbank issuers; application window not yet announced. Treasury substantial-similarity principles and FinCEN/OFAC AML-sanctions rules were proposed April 2026. 🟡 **Update (checked 2026-12-03):** the **FDIC final rule went to White House review (OIRA) Nov 16** and the **FinCEN/OFAC final AML-sanctions rule Nov 18, 2026** — neither published yet. The Fed's proposal (Federal Register Sept 29, 2026) closed comments Nov 30; a Fed governor said Nov 25 the Fed may miss the Jan 18, 2027 date. OCC application window still not announced (waits on OMB approval of its application form). The July 18, 2026 statutory deadline was only partially met. (Fed proposal read on federalregister.gov; FDIC/FinCEN/OIRA and OCC window via secondary sources and occ.gov.)
-- **🔴 CLARITY Act (market structure) — FAILED:** House-passed bill died in the Senate — cloture on the motion to proceed failed **49–50 on September 15, 2026**; still stalled as of 2026-12-03 (a motion to reconsider keeps it technically alive; no lame-duck vote announced — secondary source). It dies when the 119th Congress ends **January 3, 2027**; control of the next Congress reportedly shifts. SEC/CFTC jurisdictional ambiguity persists; Howey analysis still governs.
+- **🔴 GENIUS Act (signed July 18, 2025) — implementation update (Nov 2026):** First federal stablecoin law. Only "permitted issuers" (insured-depository subsidiaries, federal-qualified nonbanks, or state-qualified issuers) may issue payment stablecoins for U.S. persons; 1:1 liquid reserves and monthly public reserve disclosures. **OCC final rule adopted October 21, 2026 (Bulletin 2026-50), effective January 18, 2027** — the first federal rulebook for bank and nonbank issuers; application window not yet announced. Treasury substantial-similarity principles and FinCEN/OFAC AML-sanctions rules were proposed April 2026. 🟡 **Update (checked 2026-12-03):** the **FDIC final rule went to White House review (OIRA) Nov 16** and the **FinCEN/OFAC final AML-sanctions rule Nov 18, 2026** — neither published yet. The Fed's proposal (Federal Register Sept 29, 2026) closed comments Nov 30; a Fed governor said Nov 25 the Fed may miss the Jan 18, 2027 date. OCC application window still not announced (waits on OMB approval of its application form). The July 18, 2026 statutory deadline was only partially met. (Fed proposal read on federalregister.gov; FDIC/FinCEN/OIRA and OCC window via secondary sources and occ.gov.) 🟡 **Update (checked 2026-12-13):** the **FDIC final rule is out** — Federal Register Dec 14, 2026 (FR Doc. 2026-25361, 91 FR 82356), **effective January 18, 2027**, approval rules for issuers that are subsidiaries of FDIC-supervised banks; the FDIC's own anti-money-laundering rule for these issuers comes separately. FinCEN/OFAC final still at OIRA (reginfo.gov); no Fed action; Treasury rules still proposed; OCC still not accepting applications (occ.gov).
+- **🔴 CLARITY Act (market structure) — FAILED:** House-passed bill died in the Senate — cloture on the motion to proceed failed **49–50 on September 15, 2026**; still stalled as of 2026-12-13, no year-end vehicle found; two House members spoke Dec 1 of reviving a version in 2027 (a motion to reconsider keeps it technically alive; no lame-duck vote announced — secondary source). It dies when the 119th Congress ends **January 3, 2027**; control of the next Congress reportedly shifts. SEC/CFTC jurisdictional ambiguity persists; Howey analysis still governs.
 - SEC enforcement posture toward digital assets has softened under current leadership; Howey analysis still governs whether a token is a security.
 - If any product involves digital assets, specialized legal review essential.
 
@@ -93,13 +93,13 @@ FinCEN's interim final rule (March 26, 2025) removed BOI reporting requirements 
 🔴 CFPB **revoked** its 2024 interpretive rule treating BNPL like credit cards (2025) and stated it will not prioritize BNPL enforcement. Regulation Z credit-card protections no longer imputed to BNPL at the federal level; state law and general UDAAP still apply.
 
 ### Open Banking / Data Sharing
-🔴 CFPB Section 1033 rule (finalized Oct 2024) is **enjoined** — E.D. Kentucky preliminary injunction bars enforcement while CFPB rewrites the rule. The first compliance date (April 1, 2026) passed without effect. **Update (checked 2026-12-03):** CFPB sent a new 1033 proposal to OIRA on **August 4, 2026**; it is **still at OIRA and not published** (100+ days), and a Sixth Circuit appeal of the injunction continues (fee-for-data-access is the central question). consumerfinance.gov's 1033 page has not been updated since 2024; status via secondary source. Don't build compliance or product plans on the 2024 rule's specifics.
+🔴 CFPB Section 1033 rule (finalized Oct 2024) is **enjoined** — E.D. Kentucky preliminary injunction bars enforcement while CFPB rewrites the rule. The first compliance date (April 1, 2026) passed without effect. **Update (checked 2026-12-03):** CFPB sent a new 1033 proposal to OIRA on **August 4, 2026**; it is **still at OIRA and not published** (checked 2026-12-13 on reginfo.gov; 130+ days), and a Sixth Circuit appeal of the injunction continues (fee-for-data-access is the central question). consumerfinance.gov's 1033 page has not been updated since 2024; status via secondary source. Don't build compliance or product plans on the 2024 rule's specifics.
 
 ---
 
 ## Emerging / Watch Areas
 
-- **🔴 GENIUS Act implementing rules** — OCC final (effective Jan 18, 2027); FDIC and FinCEN/OFAC finals at OIRA (Nov 2026); Fed and Treasury still proposed. Watch for application-window announcements.
+- **🔴 GENIUS Act implementing rules** — OCC and FDIC finals (both effective Jan 18, 2027; FDIC published Dec 14, 2026); FinCEN/OFAC final at OIRA (since Nov 18, 2026); Fed and Treasury still proposed. Watch for application-window announcements.
 - **🟡 Digital asset market structure** — CLARITY dead this Congress (Sept 2026 cloture failure); expect a reshaped debate under the incoming Congress.
 - **🟡 CFPB posture shift** — CFPB withdrew 67 guidance documents (May 2025), rescinded the BNPL rule, and scaled back enforcement broadly. The earlier UDAAP-as-discrimination expansion is no longer active policy. Caution: statutes are unchanged — posture can reverse with the next administration, and state AGs/state UDAP laws remain active.
 - **AI in financial decisions** — federal guidance rolled back, but ECOA/FCRA adverse-action requirements still fully apply to algorithmic underwriting.
@@ -120,5 +120,6 @@ FinCEN's interim final rule (March 26, 2025) removed BOI reporting requirements 
 
 ---
 
-*Last verified against: federalregister.gov (incl. public-inspection copies), sec.gov, consumerfinance.gov (2026-12-03); occ.gov (added to the whitelist 2026-12-03); OIRA status and CLARITY status via secondary sources (not on the whitelist). congress.gov not reached.*  
-*Next scheduled check: 2026-12-13*
+*Last verified 2026-12-13 against: federalregister.gov (FDIC GENIUS rule), reginfo.gov, federalreserve.gov, occ.gov, treasury.gov, consumerfinance.gov, sec.gov; fdic.gov and congress.gov unreachable (CLARITY status via secondary sources).*  
+*Earlier: federalregister.gov (incl. public-inspection copies), sec.gov, consumerfinance.gov (2026-12-03); occ.gov (added to the whitelist 2026-12-03); OIRA status and CLARITY status via secondary sources (not on the whitelist). congress.gov not reached.*  
+*Next scheduled check: 2026-12-20*

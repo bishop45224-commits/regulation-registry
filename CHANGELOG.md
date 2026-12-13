@@ -4,6 +4,38 @@ Each weekly check adds an entry: what changed (🟢 informational · 🟡 adviso
 
 ---
 
+## 2026-12-13 — weekly check (since 2026-12-03)
+
+### 🔴 Material
+- ai_automation: **Colorado HB 26-1263** (conversational AI operators, ch. 208 of 2026) added. Duties from **2027-01-01**: age estimation, AI disclosure, minor protections, self-harm protocol, annual AG report from 2027-07-01. It covers services that "primarily simulate human conversation"; whether a task-focused assistant like SkaiSked's is excluded is **not yet confirmed** (enacted text not read). Enacted in May; missed by earlier checks.
+- Still open from 2026-12-03 and still due on time: WA ESHB 2225 (2027-01-01), app-store age laws (TX in force, CA and AL 2027-01-01), Google Play deadlines (2027-01-27), Delaware HB 380 (2027-01-01, confirmed on legis.delaware.gov).
+
+### 🟡 Advisory
+- ai_automation: **NY S9051-B** — the sponsor's Oct 30 release says the date moves to **2027-06-01** by chapter amendment; the text still says 2027-01-01 and no amendment bill exists yet.
+- ai_automation: **Ohio HB 524** (AI that encourages self-harm or harm to others; AG fines up to $50,000) had its 6th hearing Dec 8; may get a floor vote in the session's last week.
+- ai_automation: CA SB 243 exclusion confirmed word for word ("used only for ... productivity ..."); SB 1119 child-safety duties start 2027-07-01; Oregon SB 1546 confirmed (productivity software excluded). Nine more state chatbot laws listed for a later pass.
+- privacy_data: CA AB 1043/AB 1856 — Windows builds are in scope; most Linux distributions likely aren't OS providers (secondary). Utah HB 498 developer duties 2027-05-06 and Louisiana HB 977 (Act 185) 2027-07-01 now confirmed on official sites. Alabama: suit stayed, AG says no enforcement until rules (~July 2027).
+- privacy_data: FTC and five states settled with **Rocket Money** (Dec 10, $27.5M) over a hard-to-cancel subscription; cancelling must be as easy as signing up. Matters if SkaiSked sells a paid plan.
+- financial_services: **FDIC GENIUS Act final rule** published Dec 14, 2026, effective 2027-01-18. FinCEN/OFAC final still at OIRA; Fed, Treasury, OCC window unchanged.
+- standards_frameworks / ai_automation: NIST released (Dec 9) an initial public draft of the AI RMF update, renamed **"Super Intelligence Risk Management Framework (SI RMF) 2.0"** (SP 2400-101); comments due 2027-02-08. AI RMF 1.0 still governs until final.
+- employment_tech: EEOC approved (Dec 8) rules rescinding the Uniform Guidelines' selection standards and the EEO-1 to EEO-6 reports; effective 30/60 days after publication (not yet published).
+
+### 🟢 Informational
+- DOL contractor rule: published Nov 23, 2026 (not Nov 19, the announcement), **effective 2027-01-22** confirmed.
+- No change: FTC AI-accuracy policy statement (still proposed; docket FTC-2026-0859 confirmed), FCC TCPA (reply comments 2026-12-28), CFPB 1033 (still at OIRA), CLARITY Act, SECURE Data Act (introduced April 21, corrected), BOI rule, TX SB 2420 (no Fifth Circuit ruling), Utah AI Policy Act repeal (still 2027-07-01), xAI v. Colorado (no ruling), EU AI Act, NIST CSF 2.0, NAIC bulletin map (now dated Dec 3, still 28 states + DC + PR, Ohio not listed), Ohio HB 801 (no action since Nov 17).
+- Not added (outside the registry's scope or not relevant to current projects): DOL 401(k) investment-menu rule, DOL H-1B/PERM wage rule, SEC proposals of Dec 7–11, CFPB mortgage-servicing rule.
+
+### Reused, not re-checked
+- Google Play deadlines, Gemma terms and Qwen licence: policy-changes watch urgent check of 2026-12-07 (no change). The same check flagged a llama.cpp security flaw; that is a software security matter handled by the policy watch, not a regulation, so it is not logged here.
+
+### Sources list
+- `sources/approved_sources.json` v1.2: added the official sites this check newly cites — reginfo.gov, supremecourt.gov, ca5.uscourts.gov, federalreserve.gov, treasury.gov, fdic.gov, and state sites leg.colorado.gov, coag.gov, oregonlegislature.gov, ohiohouse.gov, ohiosenate.gov, legis.delaware.gov, legis.la.gov, assembly.ca.gov, leginfo.legislature.ca.gov. Secondary sources (LegiScan, news, law firms) stay off.
+
+### Could not reach
+fdic.gov (press release and board pages; FDIC rule read on federalregister.gov), congress.gov, fcc.gov, leginfo.legislature.ca.gov, app.leg.wa.gov, legislature.ohio.gov, statusreport.lsc.ohio.gov, the federalregister.gov pages for two documents (govinfo.gov copies used), EUR-Lex article text (summary only), the xAI v. Colorado docket (secondary sources used), the policy-changes channel's memory (its baseline file was readable). Not tried: regulations.gov, cftc.gov.
+
+---
+
 ## 2026-12-03 — first weekly upkeep pass (catch-up; files last checked 2026-11-16)
 
 ### Structure and fixes
