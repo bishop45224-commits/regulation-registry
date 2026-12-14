@@ -1,8 +1,8 @@
 ---
 domain: Insurance Technology
-version: 1.3
-last_verified: 2026-12-03
-next_check_due: 2026-12-13
+version: 1.4
+last_verified: 2026-12-13
+next_check_due: 2026-12-20
 sources: [naic.org, federalregister.gov, ecfr.gov]
 applies_to_projects: []
 quasi_governmental_source: true
@@ -125,7 +125,7 @@ Using third-party data sources (credit, public records, IoT, telematics) in unde
 
 ## Emerging / Watch Areas
 
-- **State AI bulletin adoption** — 28 states + DC + PR per NAIC map of Nov 13, 2026 (Ohio not adopted); trajectory toward 40+ continues. NAIC is also intensifying AI oversight work (model governance, health-insurer AI use).
+- **State AI bulletin adoption** — 28 states + DC + PR per NAIC map of Dec 3, 2026 (unchanged since Nov 13) (Ohio not adopted); trajectory toward 40+ continues. NAIC is also intensifying AI oversight work (model governance, health-insurer AI use).
 - **🟡 GLBA/Safeguards enforcement** — FTC Safeguards Rule breach reporting (30-day notice for 500+ consumer breaches) has been live since May 2024 and applies to insurance agencies as financial institutions; FTC issued updated FAQ guidance June 2025. See privacy_data.md GLBA section.
 - **Embedded insurance** — new distribution model drawing regulatory attention. Affinity and embedded products face additional disclosure scrutiny.
 - **Parametric and usage-based insurance** — new product structures attracting regulatory examination of rating and underwriting rules.
@@ -147,5 +147,5 @@ Using third-party data sources (credit, public records, IoT, telematics) in unde
 
 ---
 
-*Last verified against: naic.org adoption map (2026-12-03). Other items: nothing pending; federal items unchanged per this week's federal check.*  
-*Next scheduled check: 2026-12-13*
+*Last verified against: naic.org adoption map (read 2026-12-13; map status as of Dec 3, 2026, still 28 states + DC + PR, Ohio not listed). Other items: nothing pending; federal items unchanged per this week's federal check.*  
+*Next scheduled check: 2026-12-20*

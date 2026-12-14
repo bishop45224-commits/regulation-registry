@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "last_updated": "2026-12-03",
-    "version": "1.1",
-    "note": "Only domains listed here may be queried by the update script. No open web crawling permitted. v1.1 (2026-12-03) adds the official and platform sites the registry files already cite; entries marked non_regulatory are platform or standards-body pages, not law."
+    "last_updated": "2026-12-13",
+    "version": "1.2",
+    "note": "Only domains listed here may be queried by the update script. No open web crawling permitted. v1.1 (2026-12-03) adds the official and platform sites the registry files already cite; entries marked non_regulatory are platform or standards-body pages, not law. v1.2 (2026-12-13) adds official sites newly cited in the 2026-12-13 check."
   },
   "federal": {
     "label": "Federal Primary Sources",
@@ -39,6 +39,24 @@
         "domain": "justice.gov",
         "note": "DOJ filings and statements, e.g. xAI v. Colorado intervention",
         "added": "2026-12-03"
+      },
+      {
+        "name": "OIRA / Reginfo",
+        "domain": "reginfo.gov",
+        "note": "Status of rules under White House review",
+        "added": "2026-12-13"
+      },
+      {
+        "name": "Supreme Court",
+        "domain": "supremecourt.gov",
+        "note": "Dockets and orders",
+        "added": "2026-12-13"
+      },
+      {
+        "name": "Fifth Circuit",
+        "domain": "ca5.uscourts.gov",
+        "note": "Opinions and orders (e.g. Texas SB 2420 appeal)",
+        "added": "2026-12-13"
       }
     ]
   },
@@ -105,6 +123,24 @@
         "domain": "occ.gov",
         "note": "Office of the Comptroller of the Currency, GENIUS Act rulemaking",
         "added": "2026-12-03"
+      },
+      {
+        "name": "Federal Reserve",
+        "domain": "federalreserve.gov",
+        "note": "Fed rules and press releases (GENIUS Act)",
+        "added": "2026-12-13"
+      },
+      {
+        "name": "U.S. Treasury",
+        "domain": "treasury.gov",
+        "note": "Treasury rules (GENIUS Act)",
+        "added": "2026-12-13"
+      },
+      {
+        "name": "FDIC",
+        "domain": "fdic.gov",
+        "note": "FDIC rules (GENIUS Act)",
+        "added": "2026-12-13"
       }
     ]
   },
@@ -163,6 +199,60 @@
         "domain": "legislature.ohio.gov",
         "note": "OH bill text and status (SkaiSked home state)",
         "added": "2026-12-03"
+      },
+      {
+        "name": "Colorado General Assembly",
+        "domain": "leg.colorado.gov",
+        "note": "CO bill pages",
+        "added": "2026-12-13"
+      },
+      {
+        "name": "Colorado Attorney General",
+        "domain": "coag.gov",
+        "note": "CO AI and privacy rules",
+        "added": "2026-12-13"
+      },
+      {
+        "name": "Oregon Legislature",
+        "domain": "oregonlegislature.gov",
+        "note": "OR session laws",
+        "added": "2026-12-13"
+      },
+      {
+        "name": "Ohio House",
+        "domain": "ohiohouse.gov",
+        "note": "OH House bill and committee pages",
+        "added": "2026-12-13"
+      },
+      {
+        "name": "Ohio Senate",
+        "domain": "ohiosenate.gov",
+        "note": "OH Senate bill pages",
+        "added": "2026-12-13"
+      },
+      {
+        "name": "Delaware General Assembly",
+        "domain": "legis.delaware.gov",
+        "note": "DE bill pages",
+        "added": "2026-12-13"
+      },
+      {
+        "name": "Louisiana Legislature",
+        "domain": "legis.la.gov",
+        "note": "LA bills and acts",
+        "added": "2026-12-13"
+      },
+      {
+        "name": "California Assembly committees",
+        "domain": "assembly.ca.gov",
+        "note": "CA Assembly committee analyses (e.g. apcp.assembly.ca.gov)",
+        "added": "2026-12-13"
+      },
+      {
+        "name": "California Legislative Information",
+        "domain": "leginfo.legislature.ca.gov",
+        "note": "CA statute and bill text",
+        "added": "2026-12-13"
       }
     ]
   },

@@ -22,8 +22,8 @@
   "_states_note": "OH is where the developer operates. Users can be anywhere in the US, so laws that apply to any app regardless of size are tracked in the registry files themselves (see the SkaiSked watch list below) rather than by switching on all 50 states.",
 
   "skaisked_watch": [
-    "App store age-signal laws: TX SB 2420 (in force), CA AB 1043 and AL HB 161 (2027-01-01), UT SB 142 and LA HB 570 (2027) — privacy_data.md",
-    "AI companion / chatbot laws that may reach an open-ended assistant: NY S9051-B and WA ESHB 2225 (2027-01-01), CA SB 243 — ai_automation.md",
+    "App store age-signal laws: TX SB 2420 (in force), CA AB 1043 and AL HB 161 (2027-01-01), UT HB 498 (2027-05-06) and LA HB 977 (2027-07-01); CA covers Windows builds, most Linux distros likely not — privacy_data.md",
+    "AI companion / chatbot laws that may reach an open-ended assistant: NY S9051-B (2027-01-01, likely moving to 2027-06-01) and WA ESHB 2225 (2027-01-01), CO HB 26-1263 (2027-01-01, exclusion unconfirmed), CA SB 243, OR SB 1546; pending OH HB 524 — ai_automation.md",
     "Consumer health data laws (WA My Health My Data and similar) if users type health details — privacy_data.md",
     "State breach-notice laws once sync sends data off the device — privacy_data.md",
     "Encryption export self-classification (EAR 740.17) — privacy_data.md",
@@ -41,9 +41,9 @@
   },
 
   "registry": {
-    "last_checked": "2026-12-03",
-    "last_updated": "2026-12-03",
-    "next_check_due": "2026-12-13",
+    "last_checked": "2026-12-13",
+    "last_updated": "2026-12-13",
+    "next_check_due": "2026-12-20",
     "pending_deltas": []
   },
 
