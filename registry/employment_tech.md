@@ -95,7 +95,7 @@ Remote work and employee monitoring technology:
 ## Emerging / Watch Areas
 
 - **Federal AI employment regulation** — direction reversed: the Dec 2025 federal AI EO pushes **preemption of state AI laws** (including employment AI rules) rather than new federal requirements. State laws remain enforceable pending litigation. High volatility.
-- **Gig worker classification** — DOL final rescission/replacement rule issued Nov 2026, effective ~Jan 22, 2027 (see FLSA section). State-level reclassification rules (CA AB5, NJ, NY) unaffected by the federal rollback.
+- **Gig worker classification** — DOL final rescission/replacement rule issued Nov 2026, effective Jan 22, 2027 (see FLSA section). State-level reclassification rules (CA AB5, NJ, NY) unaffected by the federal rollback.
 - **🔴 Non-compete agreements — federal ban is DEAD:** The FTC's 2024 non-compete rule was vacated (N.D. Tex.); the FTC dropped its appeals in September 2025 and removed the rule from the CFR effective Feb 12, 2026. **State law now governs** — and many states restrict non-competes. FTC continues case-by-case Section 5 enforcement against egregious non-compete use.
 - **Workplace AI monitoring** — NLRB and state agencies actively developing rules. High velocity sub-area.
 - **Pay transparency** — state pay transparency laws continue expanding; verify per-state before posting roles.

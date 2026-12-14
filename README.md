@@ -1,7 +1,7 @@
 # Regulation Registry
 **Version:** 1.1  
 **Created:** 2026-05-02  
-**Updated:** 2026-12-03 (weekly upkeep by pull request, project forms, platform and standards files)  
+**Updated:** 2026-12-14 (whitelist v1.2; project-form naming tidied)  
 **Owner:** Alvertis Bishop III
 
 ---
@@ -68,7 +68,7 @@ BUILD
     │
     ▼
 BUILD COMPLETE
-    → Set "build_complete": true in reg_manifest.json
+    → Set "build_complete": true in the project form
     → Review violations and gray areas flagged
     │
     ▼
@@ -111,7 +111,7 @@ The update script **only pulls from domains on the approved whitelist** in `sour
 - Tier 2 (Domain agencies): ftc.gov, nist.gov, cftc.gov, sec.gov, dol.gov, eeoc.gov, consumerfinance.gov
 - Tier 2.5 (Quasi-governmental): naic.org — weight accordingly
 
-Since v1.1 (2026-12-03) the whitelist also holds the sites the registry files cite: govinfo.gov, justice.gov and occ.gov; the state legislature and attorney-general sites in `state_official`; and two non-regulatory groups, `platform_rules` (Google Play, Android, Gemma, Hugging Face, Microsoft Store pages) and `standards_frameworks` (iso.org, aicpa-cima.com). Entries marked `non_regulatory` are platform or standards-body rules, not law. Secondary sources such as law-firm or advocacy summaries stay off the list and are only used to find a primary source.
+Since v1.1 (2026-12-03) the whitelist also holds the sites the registry files cite: govinfo.gov, justice.gov and occ.gov; the state legislature and attorney-general sites in `state_official`; and two non-regulatory groups, `platform_rules` (Google Play, Android, Gemma, Hugging Face, Microsoft Store pages) and `standards_frameworks` (iso.org, aicpa-cima.com). v1.2 (2026-12-13) added the official sites the 2026-12-13 check newly cited: reginfo.gov, supremecourt.gov and ca5.uscourts.gov (federal); federalreserve.gov, treasury.gov and fdic.gov (financial); and more state sites (Colorado, Oregon, Ohio House and Senate, Delaware, Louisiana, California). The list now holds 44 domains. Entries marked `non_regulatory` are platform or standards-body rules, not law. Secondary sources such as law-firm or advocacy summaries stay off the list and are only used to find a primary source.
 
 ---
 

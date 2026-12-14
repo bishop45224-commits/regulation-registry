@@ -44,7 +44,7 @@ CPA attestation (also under SSAE 18) against the Trust Services Criteria: Securi
 
 ### NIST Cybersecurity Framework (CSF 2.0)
 Voluntary; not certifiable. Common language for security programs (Govern, Identify, Protect, Detect, Respond, Recover). Often the internal skeleton onto which ISO/SOC controls are mapped.
-🟢 **Status (checked 2026-12-03 on nist.gov):** no CSF 2.1. New companion pieces only (e.g., a draft quick-start guide on using AI for CSF analysis, SP 1353; final SP 1347; community profiles). The Cyber AI Profile (IR 8596) is still a preliminary draft (Dec 16, 2025).
+🟢 **Status (checked 2026-12-03 on nist.gov):** no CSF 2.1. New companion pieces only (e.g., a draft quick-start guide on using AI for CSF analysis, SP 1353; final SP 1347; community profiles). The Cyber AI Profile (IR 8596) is still a preliminary draft (Dec 16, 2025). 🟢 **Checked again 2026-12-13:** CSF 2.0 core unchanged; only a sector profile draft (semiconductor manufacturing) is new.
 
 ### NIST AI Risk Management Framework (AI RMF 1.0 + Generative AI Profile)
 Voluntary; not certifiable — but the most legally significant framework in this file for AI work:
@@ -53,7 +53,6 @@ Voluntary; not certifiable — but the most legally significant framework in thi
 - **Colorado SB 26-189 / CPPA ADMT rules:** documentation and governance expectations align with RMF functions.
 - Referenced in federal procurement and enforcement conversations as the standard of care.
 - 🟡 **Revision draft out (checked 2026-12-13 on nist.gov):** on **December 9, 2026** NIST released an initial public draft of the first update, renamed the **"Super Intelligence Risk Management Framework (SI RMF) 2.0" (NIST SP 2400-101)**. **Comments due February 8, 2027.** AI RMF 1.0 stays the published version until a final is issued, so laws that point to it (TRAIGA's safe harbor) still mean 1.0 for now. Read what changes before the final; a governance plan built on 1.0 may need updating.
-- 🟢 NIST CSF 2.0 core unchanged (checked 2026-12-13); only a sector profile draft (semiconductor manufacturing) is new.
 
 ---
 

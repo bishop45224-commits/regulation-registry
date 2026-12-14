@@ -1,6 +1,6 @@
 {
   "_schema_version": "1.0",
-  "_note": "Copy this file into your project root as reg_manifest.json and fill in the fields.",
+  "_note": "Copy this file to manifests/projects/<project>.json and fill in the fields.",
 
   "project": {
     "name": "YOUR_PROJECT_NAME",
