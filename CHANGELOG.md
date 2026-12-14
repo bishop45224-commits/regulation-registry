@@ -4,6 +4,19 @@ Each weekly check adds an entry: what changed (🟢 informational · 🟡 adviso
 
 ---
 
+## 2026-12-14 — tidy after merging the 2026-12-13 check (no sources re-checked)
+
+Read every file on main in full after PR #2 merged. All 7 registry files, both project-form files and both source lists are present, parse, and carry the same dates (verified 2026-12-13, next check 2026-12-20). Colorado HB 26-1263, the NY S9051-B date note and Ohio HB 524 landed intact, every "see ….md" points to a file that exists, and every official site the files cite is on the whitelist. No contradictions in substance. Wording fixes only:
+- README: noted whitelist v1.2 (44 domains); workflow now says "project form" instead of the old `reg_manifest.json` name.
+- `manifest_schema.json`: copy instruction now points to `manifests/projects/<project>.json`, matching the README.
+- insurance_tech: main NAIC bulletin paragraph now cites the Dec 3 map, like its watch list and the other files.
+- standards_frameworks: the Dec 13 CSF note moved from the AI RMF section into the CSF section.
+- employment_tech: contractor-rule date no longer marked approximate (confirmed Jan 22, 2027).
+- financial_services: GENIUS Act heading date updated; privacy_data: footer no longer calls legislature.ohio.gov a secondary source.
+- `scripts/reg_update.py`: usage line for state activation and the `--project` help text corrected.
+
+---
+
 ## 2026-12-13 — weekly check (since 2026-12-03)
 
 ### 🔴 Material

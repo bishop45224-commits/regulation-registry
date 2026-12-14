@@ -154,5 +154,5 @@ Several states have passed laws requiring data brokers to register and/or allow 
 ---
 
 *Last verified 2026-12-13 against: ftc.gov, govinfo.gov, ca5.uscourts.gov, supremecourt.gov, apcp.assembly.ca.gov, legis.delaware.gov, ohiohouse.gov, ohiosenate.gov, le.utah.gov, legis.la.gov; leginfo.legislature.ca.gov and legislature.ohio.gov unreachable.*  
-*Earlier: ecfr.gov, ftc.gov, govinfo.gov, capitol.texas.gov, lawfilesext.leg.wa.gov, atg.wa.gov (2026-12-03); federal bills via LegiScan and Ohio bill via legislature.ohio.gov (secondary); next-wave and app-store items partly from the policy-changes watch baseline (2026-11-30, secondary sources) — verify enacted texts. congress.gov not reached.*  
+*Earlier: ecfr.gov, ftc.gov, govinfo.gov, capitol.texas.gov, lawfilesext.leg.wa.gov, atg.wa.gov (2026-12-03); federal bills via LegiScan (secondary) and Ohio bill via legislature.ohio.gov; next-wave and app-store items partly from the policy-changes watch baseline (2026-11-30, secondary sources) — verify enacted texts. congress.gov not reached.*  
 *Next scheduled check: 2026-12-20*

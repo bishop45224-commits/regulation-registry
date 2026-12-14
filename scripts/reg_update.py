@@ -10,7 +10,7 @@ Usage:
     python reg_update.py                    # Check all registries
     python reg_update.py --project PATH     # Check for a specific project manifest
     python reg_update.py --force            # Force update regardless of freshness
-    python reg_update.py --activate-state OH insurance financial  # Activate a state for domains
+    python reg_update.py --activate-state OH --domains insurance financial  # Activate a state for domains
 """
 
 import json
@@ -517,7 +517,7 @@ def run_update(project_manifest_path: Path = None, force: bool = False):
 
 def main():
     parser = argparse.ArgumentParser(description="Regulation Registry Update Tool")
-    parser.add_argument("--project",        type=str,  help="Path to project reg_manifest.json")
+    parser.add_argument("--project",        type=str,  help="Path to a project form, e.g. manifests/projects/skaisked.json")
     parser.add_argument("--force",          action="store_true", help="Force update regardless of freshness")
     parser.add_argument("--activate-state", type=str,  help="State code to activate (e.g. OH)")
     parser.add_argument("--domains",        nargs="+", help="Domains for state activation")

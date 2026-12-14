@@ -47,7 +47,7 @@ Provides guidance on insurer use of AI/ML in underwriting, pricing, and claims. 
 - Must be able to explain decisions made by AI/ML models
 - Prohibition on proxy discrimination — using variables that are proxies for protected characteristics
 - Documentation requirements for AI model governance
-- 🟡 **Adoption update (checked 2026-12-03 on NAIC's own map, dated November 13, 2026): 30 jurisdictions — 28 states plus DC and Puerto Rico** — have adopted the bulletin. California, Colorado and New York are listed separately as having their own insurance-AI rules. **Ohio is not on the adoption list.** Over half the country now has AI-in-insurance expectations in place; NAIC continues intensifying AI oversight work, including health-insurer AI use.
+- 🟡 **Adoption update (checked 2026-12-13 on NAIC's own map, dated December 3, 2026, unchanged since November 13): 30 jurisdictions — 28 states plus DC and Puerto Rico** — have adopted the bulletin. California, Colorado and New York are listed separately as having their own insurance-AI rules. **Ohio is not on the adoption list.** Over half the country now has AI-in-insurance expectations in place; NAIC continues intensifying AI oversight work, including health-insurer AI use.
 
 **Status:** Broadly adopted. Treat as effectively binding for multi-state operations. Note: the December 2025 federal AI executive order's state-preemption push creates some uncertainty for state AI rules generally, but insurance regulation's state-based structure (McCarran-Ferguson) makes insurance AI bulletins comparatively insulated — continue complying.
 
